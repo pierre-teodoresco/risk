@@ -51,7 +51,7 @@ export function variants(answer: string) {
 
 export type Verdict = "exact" | "close" | "miss";
 /** Separators between an artist and a title in one guess: "Daft Punk - One More Time", "One More Time par Daft Punk". */
-const SEPARATORS = /\s[-–—:|\/]\s|\s[-–—]|[-–—]\s|\s(?:par|by|de)\s|,|\//;
+const SEPARATORS = /\s[-–—:|\/]\s|\s[-–—]|[-–—]\s|\s(?:par|by)\s|,|\//;
 
 function closeness(pieces: string[], answer: string) {
   let best = Infinity;

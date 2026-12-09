@@ -21,7 +21,7 @@ const fr = {
   firstBonus: "premier", points: "pts", score: "Score", ranking: "Classement", answer: "La réponse", nextIn: "Titre suivant dans", lastSong: "Classement final dans",
   audioBlocked: "Ton navigateur a bloqué le son.", audioUnlock: "Activer le son", audioError: "L’extrait ne se charge pas. L’hôte peut passer ce titre.",
   spectating: "Tu écoutes sans jouer. Ta place est gardée pour la revanche.",
-  feedArtist: "a trouvé l’artiste", feedTitle: "a trouvé le titre", feedJoined: "a rejoint la partie", feedResigned: "a abandonné", feedLeft: "est parti",
+  feedArtist: "a trouvé l’artiste", feedLabel: "a trouvé :", gotLabel: "Bien vu :", feedTitle: "a trouvé le titre", feedJoined: "a rejoint la partie", feedResigned: "a abandonné", feedLeft: "est parti",
   over: "Fin du blind test", winner: "remporte la partie", podium: "Le classement", avgTime: "Réaction moyenne", firsts: "Premiers", partsFound: "Réponses",
   replay: "Les titres de la partie", again: "Nouvelle partie", waitAgain: "L’hôte peut relancer une partie.", listenDeezer: "Écouter sur Deezer",
   previewCredit: "Extraits musicaux fournis par Deezer.",
@@ -31,7 +31,7 @@ const fr = {
     ["Répondre", "Tape l’artiste, le titre, ou les deux d’un coup (« Daft Punk - One More Time ») puis Entrée. Autant d’essais que tu veux. Majuscules, accents, ponctuation, « feat. » et petites fautes de frappe sont pardonnés. « Presque ! » signale une réponse proche. Les autres ne voient jamais ce que tu tapes, seulement ce que tu as trouvé."],
     ["Les points", `Chaque bonne réponse (artiste ou titre) vaut de ${MAX_POINTS} points tout de suite à ${MIN_POINTS} points à la dernière seconde. Le premier de la table à trouver une réponse gagne ${FIRST_BONUS} points de bonus. Ton temps de réaction est affiché à chaque titre et sa moyenne au classement final.`],
     ["Fin d’un titre", "Le titre se dévoile à la fin du temps, ou dès que tout le monde a tout trouvé. L’hôte peut passer un titre, mettre en pause (le titre reprend du début) ou terminer la partie. Abandonner te laisse écouter sans marquer."],
-    ["Les playlists", "Années 80, 90, 2000, 2010, hits d’aujourd’hui, rap français, chanson française, Disney, films et séries, spécial soirée, ou le grand mix de tout ça. Pour la playlist Disney, la première réponse est le film, pas l’interprète. Les extraits viennent de Deezer."],
+    ["Les playlists", "Par époque (années 80 à aujourd’hui), par genre (rock, metal, rap français et US, électro, R&B et soul, reggae, latino, K-pop, chanson française), Disney, films et séries, spécial soirée, génériques de dessins animés, openings d’animés, ou le grand mix de tout ça. Pour Disney, la première réponse est le film. Pour les dessins animés et les animés, une seule réponse : le nom de la série. Les extraits viennent de Deezer."],
   ] as [string, string][],
 };
 export type BlindtestTexts = typeof fr;
@@ -54,7 +54,7 @@ const en: BlindtestTexts = {
   firstBonus: "first", points: "pts", score: "Score", ranking: "Ranking", answer: "The answer", nextIn: "Next song in", lastSong: "Final ranking in",
   audioBlocked: "Your browser blocked the sound.", audioUnlock: "Turn sound on", audioError: "The clip won’t load. The host can skip this song.",
   spectating: "You are listening without playing. Your seat is kept for the rematch.",
-  feedArtist: "found the artist", feedTitle: "found the title", feedJoined: "joined the game", feedResigned: "gave up", feedLeft: "left",
+  feedArtist: "found the artist", feedLabel: "found:", gotLabel: "Nice:", feedTitle: "found the title", feedJoined: "joined the game", feedResigned: "gave up", feedLeft: "left",
   over: "Blind test over", winner: "wins the game", podium: "Ranking", avgTime: "Average reaction", firsts: "Firsts", partsFound: "Answers",
   replay: "Songs of this game", again: "New game", waitAgain: "The host can start a new game.", listenDeezer: "Listen on Deezer",
   previewCredit: "Music clips provided by Deezer.",
@@ -64,7 +64,7 @@ const en: BlindtestTexts = {
     ["Answering", "Type the artist, the title, or both at once (“Daft Punk - One More Time”) then Enter. Try as often as you like. Case, accents, punctuation, “feat.” and small typos are forgiven. “Almost!” flags a near answer. Others never see what you type, only what you found."],
     ["Points", `Each right answer (artist or title) is worth ${MAX_POINTS} points at once, down to ${MIN_POINTS} points at the last second. The first at the table to find an answer earns a ${FIRST_BONUS}-point bonus. Your reaction time shows after each song and its average in the final ranking.`],
     ["End of a song", "The song is revealed when time runs out, or as soon as everyone found everything. The host can skip a song, pause (the song starts over) or end the game. Giving up lets you listen without scoring."],
-    ["Playlists", "80s, 90s, 2000s, 2010s, today’s hits, French rap, French classics, Disney, movies and TV, party anthems, or the big mix of them all. In the Disney playlist, the first answer is the film, not the singer. Clips come from Deezer."],
+    ["Playlists", "By decade (80s to today), by genre (rock, metal, French and US rap, electronic, R&B and soul, reggae, Latin, K-pop, French classics), Disney, movies and TV, party anthems, cartoon theme songs, anime openings, or the big mix of them all. For Disney, the first answer is the film. For cartoons and anime, one answer only: the name of the show. Clips come from Deezer."],
   ],
 };
 export const blindtestTexts = (lang: Lang) => (lang === "fr" ? fr : en);

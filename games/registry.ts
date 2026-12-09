@@ -133,8 +133,8 @@ export const GAMES: GameEntry[] = [
     minutes: { min: 10, max: 20 },
     tagline: { fr: "Trois notes et tu l'as.", en: "Three notes and you've got it." },
     pitch: {
-      fr: "Près de 400 tubes en 10 playlists : trouve l'artiste et le titre avant les autres.",
-      en: "Nearly 400 hits in 10 playlists: name the artist and title before anyone else.",
+      fr: "Près de 800 titres en 20 playlists, des tubes aux génériques d'animés : sois le plus rapide.",
+      en: "Nearly 800 songs in 20 playlists, from hits to anime openings: be the fastest.",
     },
     accent: "#e2566d",
   },

@@ -85,7 +85,7 @@ function Scoreboard({ game, tx, lang }: { game: BlindtestGame; tx: BlindtestText
     return <li key={p.id} className={(p.id === game.me ? "is-me " : "") + (p.resigned ? "is-out " : "") + (!p.online ? "is-away" : "")}>
       <span className="bt-rank">{i + 1}</span><EmblemBadge emblem={p.emblem} size={30} />
       <div><b>{p.name}{p.id === game.me && <small> · {tx.you}</small>}</b>
-        <span className="bt-parts"><span className={f.artist !== null ? "is-on" : ""}>{game.label?.[lang] ?? tx.artist}</span><span className={f.title !== null ? "is-on" : ""}>{tx.title}</span>
+        <span className="bt-parts"><span className={f.artist !== null ? "is-on" : ""}>{game.label?.[lang] ?? tx.artist}</span>{!game.single && <span className={f.title !== null ? "is-on" : ""}>{tx.title}</span>}
           {f.points > 0 && <em>+{f.points}</em>}</span></div>
       <strong>{p.score}</strong></li>;
   })}</ol></section>;
@@ -96,7 +96,7 @@ function Feed({ game, tx, lang }: { game: BlindtestGame; tx: BlindtestTexts; lan
   if (!items.length) return null;
   const verb: Record<string, string> = { artist: tx.feedArtist, title: tx.feedTitle, joined: tx.feedJoined, resigned: tx.feedResigned, left: tx.feedLeft };
   return <ul className="bt-feed" aria-live="polite">{items.map((e) =>
-    <li key={e.id}><b>{e.args[0]}</b> {e.key === "artist" && game.label ? (lang === "fr" ? "a trouvé le film" : "found the movie") : verb[e.key]}{e.args[1] && (e.key === "artist" || e.key === "title") && <span> · {seconds(Number(e.args[1]), lang)}</span>}</li>)}</ul>;
+    <li key={e.id}><b>{e.args[0]}</b> {e.key === "artist" && game.label ? `${tx.feedLabel} ${game.label[lang]}` : verb[e.key]}{e.args[1] && (e.key === "artist" || e.key === "title") && <span> · {seconds(Number(e.args[1]), lang)}</span>}</li>)}</ul>;
 }
 
 function Reveal({ game, tx, lang, now }: { game: BlindtestGame; tx: BlindtestTexts; lang: Lang; now: number }) {
@@ -107,9 +107,11 @@ function Reveal({ game, tx, lang, now }: { game: BlindtestGame; tx: BlindtestTex
   const last = game.round + 1 >= game.rounds;
   return <section className="bt-reveal" aria-live="assertive">
     <img src={r.track.cover} alt="" width={160} height={160} />
-    <div><span className="bt-eyebrow">{tx.answer}</span><h2>{display(r.track.title)}</h2><p>{display(r.track.artist)}{r.label && <small> · {r.label[lang]}</small>}</p>
+    <div><span className="bt-eyebrow">{tx.answer}</span>
+      {r.single ? <><h2>{display(r.track.artist)}</h2><p>{display(r.track.title)}{r.label && <small> · {r.label[lang]}</small>}</p></>
+        : <><h2>{display(r.track.title)}</h2><p>{display(r.track.artist)}{r.label && <small> · {r.label[lang]}</small>}</p></>}
       {mine && <div className="bt-mine"><span><b>{r.label?.[lang] ?? tx.artist}</b><Found ms={mine.artist} first={mine.first.includes("artist")} lang={lang} tx={tx} /></span>
-        <span><b>{tx.title}</b><Found ms={mine.title} first={mine.first.includes("title")} lang={lang} tx={tx} /></span>
+        {!r.single && <span><b>{tx.title}</b><Found ms={mine.title} first={mine.first.includes("title")} lang={lang} tx={tx} /></span>}
         {mine.points > 0 && <strong>+{mine.points} {tx.points}</strong>}</div>}
       {!game.paused && <p className="bt-muted">{last ? tx.lastSong : tx.nextIn} {left} {tx.seconds}</p>}</div>
   </section>;
@@ -129,8 +131,8 @@ function Final({ game, tx, lang, busy, act }: Props) {
     </section>
     {game.history.length > 0 && <section className="ui-panel"><h2>{tx.replay}</h2><ol className="bt-history">{game.history.map((h) => {
       const mine = h.players.find((p) => p.id === game.me);
-      return <li key={h.round}><img src={h.track.cover} alt="" width={56} height={56} loading="lazy" /><div><b>{display(h.track.title)}</b><span>{display(h.track.artist)}</span></div>
-        {mine && <span className="bt-parts"><span className={mine.artist !== null ? "is-on" : ""}>{h.label?.[lang] ?? tx.artist}</span><span className={mine.title !== null ? "is-on" : ""}>{tx.title}</span></span>}
+      return <li key={h.round}><img src={h.track.cover} alt="" width={56} height={56} loading="lazy" /><div><b>{display(h.single ? h.track.artist : h.track.title)}</b><span>{display(h.single ? h.track.title : h.track.artist)}</span></div>
+        {mine && <span className="bt-parts"><span className={mine.artist !== null ? "is-on" : ""}>{h.label?.[lang] ?? tx.artist}</span>{!h.single && <span className={mine.title !== null ? "is-on" : ""}>{tx.title}</span>}</span>}
         <a className="ui-icon-button" href={`https://www.deezer.com/track/${h.track.id}`} target="_blank" rel="noopener noreferrer" aria-label={`${tx.listenDeezer} · ${display(h.track.title)}`} title={tx.listenDeezer}><ExternalLink size={16} /></a></li>;
     })}</ol><p className="bt-muted">{tx.previewCredit}</p></section>}
   </main>;
@@ -167,7 +169,7 @@ export default function Stage(props: Props) {
   const canGuess = game.step === "listening" && !waiting && !game.paused && !!me && !me.resigned && !done;
   const g = me?.lastGuess;
   const feedback = !g ? null : Array.isArray(g.verdict)
-    ? { kind: "ok", text: g.verdict.length === 2 ? tx.gotBoth : g.verdict[0] === "artist" ? (game.label ? (lang === "fr" ? "Bien vu, c’est le film !" : "Nice, that’s the movie!") : tx.gotArtist) : tx.gotTitle }
+    ? { kind: "ok", text: game.label && (game.single || g.verdict[0] === "artist" && g.verdict.length === 1) ? `${tx.gotLabel} ${game.label[lang]}${lang === "fr" ? " !" : "!"}` : g.verdict.length === 2 ? tx.gotBoth : g.verdict[0] === "artist" ? tx.gotArtist : tx.gotTitle }
     : { kind: g.verdict, text: g.verdict === "close" ? tx.close_ : g.verdict === "already" ? tx.already : tx.miss };
 
   async function submit(e: FormEvent) {
@@ -198,13 +200,13 @@ export default function Stage(props: Props) {
       {clip.failed && game.step === "listening" && <div className="bt-alert is-error">{tx.audioError}</div>}
       {me?.resigned ? <p className="bt-muted bt-center">{tx.spectating}</p>
         : game.step === "listening" && <form className="bt-guess" onSubmit={(e) => void submit(e)}>
-          <label htmlFor="bt-guess">{tx.guessLabel}</label>
+          <label htmlFor="bt-guess">{game.single && game.label ? game.label[lang] : tx.guessLabel}</label>
           <div><input id="bt-guess" ref={input} value={text} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} maxLength={120}
             placeholder={done ? tx.allFound : tx.guessPlaceholder} disabled={done} onChange={(e) => setText(e.target.value)} autoFocus />
             <button className="ui-button is-primary" disabled={!canGuess || busy || !text.trim()}>{tx.send}</button></div>
           <div className="bt-status">
             {me && <span className={"bt-chip" + (me.found.artist !== null ? " is-on" : "")}>{game.label?.[lang] ?? tx.artist}{me.found.artist !== null && <> · {seconds(me.found.artist, lang)}</>}</span>}
-            {me && <span className={"bt-chip" + (me.found.title !== null ? " is-on" : "")}>{tx.title}{me.found.title !== null && <> · {seconds(me.found.title, lang)}</>}</span>}
+            {me && !game.single && <span className={"bt-chip" + (me.found.title !== null ? " is-on" : "")}>{tx.title}{me.found.title !== null && <> · {seconds(me.found.title, lang)}</>}</span>}
             {feedback && <span className={"bt-feedback is-" + feedback.kind} key={g!.at} role="status">{feedback.text}</span>}
           </div>
         </form>}

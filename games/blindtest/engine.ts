@@ -13,7 +13,12 @@ const GUESS_GAP_MS = 250;
 const MAX_GUESS = 120;
 
 export type Track = { id: number; artist: string; title: string; cover: string };
-export type Playlist = { id: string; name: { fr: string; en: string }; artistLabel?: { fr: string; en: string }; tracks: Track[] };
+/**
+ * `artistLabel` renames the first answer (a film, a cartoon). A `single` playlist asks one answer only
+ * (the show of a theme song): finding it counts for both parts.
+ */
+export type Playlist = { id: string; name: { fr: string; en: string }; artistLabel?: { fr: string; en: string }; single?: boolean; tracks: Track[] };
+type Extra = { label?: { fr: string; en: string }; single?: boolean };
 export const PLAYLISTS = (library as { playlists: Playlist[] }).playlists;
 export const playlistInfo = () => [
   { id: MIX, name: { fr: "Le grand mix", en: "The big mix" }, count: new Set(PLAYLISTS.flatMap((p) => p.tracks.map((t) => t.id))).size },
@@ -31,13 +36,13 @@ export type Player = {
   stats: { parts: number; time: number; firsts: number };
   resigned: boolean; left: boolean;
 };
-export type RoundResult = { round: number; track: Track; label?: { fr: string; en: string }; players: { id: string; artist: number | null; title: number | null; points: number; first: Part[] }[] };
+export type RoundResult = { round: number; track: Track; label?: { fr: string; en: string }; single?: boolean; players: { id: string; artist: number | null; title: number | null; points: number; first: Part[] }[] };
 export type Game = {
   game: "blindtest"; code: string; channel: string; revision: number; created: number; updated: number;
   host: string; players: Player[]; phase: "lobby" | "playing" | "finished"; step: "listening" | "reveal";
   options: Options;
   /** Songs of this game, in play order. Only the current one leaves the server, and only its id until the reveal. */
-  queue: (Track & { label?: { fr: string; en: string } })[];
+  queue: (Track & Extra)[];
   /** When the game was started: keeps audio tokens of a rematch distinct. */
   started: number;
   round: number; startAt: number | null; deadline: number | null;
@@ -82,7 +87,8 @@ export function pickSongs(options: Options, random: () => number) {
   const pool = new Map<number, Game["queue"][number]>();
   for (const p of PLAYLISTS) {
     if (options.playlist !== MIX && p.id !== options.playlist) continue;
-    for (const t of p.tracks) if (!pool.has(t.id)) pool.set(t.id, p.artistLabel ? { ...t, label: p.artistLabel } : t);
+    for (const t of p.tracks)
+      if (!pool.has(t.id)) pool.set(t.id, { ...t, ...(p.artistLabel ? { label: p.artistLabel } : {}), ...(p.single ? { single: true } : {}) });
   }
   // Two versions of one song (a film and a party playlist) count as one.
   const seen = new Set<string>();
@@ -100,7 +106,7 @@ function startRound(g: Game, now: number) {
 }
 function reveal(g: Game, now: number) {
   const track = g.queue[g.round];
-  g.history.push({ round: g.round, track: { id: track.id, artist: track.artist, title: track.title, cover: track.cover }, ...(track.label ? { label: track.label } : {}),
+  g.history.push({ round: g.round, track: { id: track.id, artist: track.artist, title: track.title, cover: track.cover }, ...(track.label ? { label: track.label } : {}), ...(track.single ? { single: true } : {}),
     players: g.players.filter((p) => !p.left).map((p) => ({ id: p.id, artist: p.found.artist, title: p.found.title, points: p.found.points, first: p.found.first })) });
   g.step = "reveal"; g.deadline = now + REVEAL_MS;
   log(g, "reveal", display(track.artist), display(track.title));
@@ -150,7 +156,7 @@ function guess(g: Game, p: Player, text: unknown, now: number) {
   if (p.lastGuess && now - p.lastGuess.at < GUESS_GAP_MS) fail("slowDown");
   const track = g.queue[g.round];
   const elapsed = Math.min(now - g.startAt, g.options.duration * 1000);
-  const verdicts = judgeSong(text, track.artist, track.title);
+  const verdicts = judgeSong(text, track.artist, track.single ? track.artist : track.title);
   const gained: Part[] = [];
   for (const part of ["artist", "title"] as const) {
     if (p.found[part] !== null || verdicts[part] !== "exact") continue;
@@ -160,7 +166,7 @@ function guess(g: Game, p: Player, text: unknown, now: number) {
     p.stats.parts++; p.stats.time += elapsed;
     if (first) { p.found.first.push(part); p.stats.firsts++; }
     gained.push(part);
-    log(g, part, p.name, String(elapsed));
+    if (!(track.single && part === "title")) log(g, part, p.name, String(elapsed));
   }
   const close = (["artist", "title"] as const).some((part) => p.found[part] === null && verdicts[part] === "close");
   const already = (["artist", "title"] as const).some((part) => p.found[part] !== null && !gained.includes(part) && verdicts[part] === "exact");
@@ -245,7 +251,7 @@ export function publicGame(g: Game, actor: string) {
   return { game: g.game, code: g.code, channel: g.channel, revision: g.revision, host: g.host, phase: g.phase, step: g.step,
     options: g.options, round: g.round, rounds: g.queue.length, startAt: g.startAt, deadline: g.deadline,
     paused: g.paused, pauseReason: g.pauseReason, pausedStart: g.pausedStart,
-    label: current?.label ?? null,
+    label: current?.label ?? null, single: !!current?.single,
     revealed: g.step === "reveal" || g.phase === "finished" ? g.history.at(-1) ?? null : null,
     history: g.phase === "finished" ? g.history : [],
     events: g.events, me: actor, serverTime: Date.now(),

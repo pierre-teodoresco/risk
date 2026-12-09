@@ -109,6 +109,20 @@ test("a round: countdown, guesses, speed points, first bonus and reveal", () => 
   assert.equal(g.players[0].found.artist, null);
 });
 
+test("a theme-song playlist asks one answer: the show counts for both parts", () => {
+  const single = PLAYLISTS.find((p) => p.single)!;
+  assert.ok(single && single.artistLabel);
+  let g = start(1, { playlist: single.id, rounds: 10, duration: 30 });
+  const a = g.host;
+  assert.equal(publicGame(g, a).single, true);
+  g = act(g, a, "guess", g.startAt! + 2000, { text: first(song(g).artist) });
+  assert.equal(g.players[0].found.artist, 2000);
+  assert.equal(g.players[0].found.title, 2000);
+  assert.equal(g.step, "reveal");
+  assert.equal(g.history[0].single, true);
+  assert.equal(g.events.filter((e) => e.key === "artist" || e.key === "title").length, 1);
+});
+
 test("points shrink with time, from the maximum to the floor", () => {
   assert.equal(pointsFor(0, 30), MAX_POINTS);
   assert.equal(pointsFor(30000, 30), MIN_POINTS);
