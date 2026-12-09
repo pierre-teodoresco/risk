@@ -8,7 +8,8 @@
     "start": "next start --hostname 0.0.0.0",
     "test": "tsx --test tests/*.test.ts",
     "typecheck": "tsc --noEmit",
-    "test:integration": "tsx scripts/integration.ts"
+    "test:integration": "tsx scripts/integration.ts",
+    "blindtest:library": "tsx scripts/blindtest-library.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.117.3",

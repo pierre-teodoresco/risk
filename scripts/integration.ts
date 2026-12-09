@@ -390,4 +390,45 @@ for (const [game, opening, illegal] of [
   assert.equal(restored.me, second.game.me);
   console.log("PASS Jeu oublié: routing, factions, start, resign, single result report, rematch and seat restore");
 }
+{
+  // Blind test: the song stays secret, audio goes through an opaque link, wrong guesses wake nobody.
+  const q = (path: string) => path + "?game=blindtest";
+  const create = await req(q("/api/rooms"), undefined, { game: "blindtest", name: "QA Blind 1", emblem: 0 });
+  assert.equal(create.status, 200, JSON.stringify(create));
+  const code = create.game.code, path = q("/api/rooms/" + code);
+  console.log("Created Blind test room " + code);
+  assert.ok(create.game.playlists.length >= 9);
+  assert.equal((await req("/api/rooms/" + code)).error, "roomNotFound");
+  const options = await req(path, create.token, { type: "options", playlist: "hits-80", rounds: 10, duration: 15 });
+  assert.equal(options.status, 200, JSON.stringify(options));
+  const start = await req(path, create.token, { type: "start" });
+  assert.equal(start.status, 200, JSON.stringify(start));
+  let g = start.game;
+  assert.equal(g.step, "listening"); assert.equal(g.rounds, 10); assert.ok(typeof g.audio === "string");
+  assert.ok(!("queue" in g) && !JSON.stringify(g).includes("tokenHash"));
+  // Latecomers join a game in progress.
+  const late = await req(path, undefined, { type: "join", name: "QA Blind Late", emblem: 0 });
+  assert.equal(late.status, 200, JSON.stringify(late)); assert.equal(late.game.audio, g.audio);
+  const audio = await fetch(base + "/api/blindtest/audio?t=" + encodeURIComponent(g.audio), { redirect: "manual" });
+  assert.equal(audio.status, 302); assert.match(audio.headers.get("location") ?? "", /^https:\/\/[^/]*dzcdn\.net\//);
+  assert.equal((await fetch(base + "/api/blindtest/audio?t=forged", { redirect: "manual" })).status, 404);
+  assert.equal((await req(path, create.token, { type: "guess", text: "too early" })).error, "tooEarly");
+  await new Promise((r) => setTimeout(r, Math.max(0, g.startAt - g.serverTime) + 300));
+  const miss = await req(path, create.token, { type: "guess", text: "QA certainly not a song" });
+  assert.equal(miss.status, 200, JSON.stringify(miss));
+  assert.equal(miss.game.players[0].lastGuess.verdict, "miss");
+  assert.equal((await req(path, late.token)).game.players[0].lastGuess, null);
+  const skip = await req(path, create.token, { type: "skip" });
+  assert.equal(skip.status, 200, JSON.stringify(skip)); assert.equal(skip.game.step, "reveal");
+  assert.ok(skip.game.revealed.track.title && skip.game.revealed.track.cover);
+  const resign = await req(path, late.token, { type: "resign" });
+  assert.equal(resign.status, 200, JSON.stringify(resign));
+  const finish = await req(path, create.token, { type: "finish" });
+  assert.equal(finish.status, 200, JSON.stringify(finish)); assert.equal(finish.game.phase, "finished");
+  assert.equal(finish.game.history.length, 1); assert.equal(finish.game.audio, null);
+  const again = await req(path, create.token, { type: "again" });
+  assert.equal(again.status, 200, JSON.stringify(again)); assert.equal(again.game.phase, "lobby");
+  await req(path, late.token, { type: "leave" }); await req(path, create.token, { type: "leave" });
+  console.log("PASS Blind test: routing, secret song, audio link, late join, private guesses, reveal and rematch");
+}
 console.log("Integration suite passed against " + base);

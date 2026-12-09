@@ -121,6 +121,16 @@ Stratégie en temps réel pour **2 à 4 joueurs** (`/jeu-oublie`). Chacun part d
 
 La bataille tourne dans les navigateurs, qui ne s’échangent que les ordres par Supabase Realtime ; le serveur ne garde que la salle et le résultat. Architecture, règles détaillées, équilibrage et limites : [docs/jeu-oublie.md](docs/jeu-oublie.md). Tests : `tests/jeu-oublie.test.ts` et scénario dans `npm run test:integration`. Équilibrage des factions : `npx tsx scripts/balance-jeu-oublie.ts 30`.
 
+## Blind test
+
+Blind test musical pour **1 à 8 joueurs** (`/blindtest`), seul ou entre amis. Tout le monde entend le même extrait de 30 secondes au même moment, après un compte à rebours de 4 secondes, et tape l’artiste, le titre ou les deux. L’hôte choisit une playlist parmi dix thèmes (années 80 à aujourd’hui, rap français, chanson française, Disney, films et séries, spécial soirée) ou le grand mix, 10, 15 ou 20 titres, et 15, 20 ou 30 secondes d’écoute. Une bonne réponse vaut de 100 points tout de suite à 40 points à la dernière seconde, plus 20 points pour le premier de la table. Le temps de réaction de chacun s’affiche à chaque titre et sa moyenne au classement final. Les retardataires rejoignent en cours de partie.
+
+Les réponses tolèrent majuscules, accents, ponctuation, articles, « feat. », parenthèses et quelques fautes de frappe (`games/blindtest/match.ts`). Une réponse peut lister des variantes (« Gims/Maître Gims »). Les essais des autres joueurs ne sont jamais visibles et un essai faux ne réveille pas les autres clients.
+
+La bibliothèque (`games/blindtest/library.json`, près de 400 titres) est générée depuis `games/blindtest/sources.json` par `npm run blindtest:library`, qui retrouve chaque titre sur l’API publique de Deezer (sans clé). Une ligne de `sources.json` : `Réponse artiste | Réponse titre | interprète Deezer si différent`. Les liens d’extraits Deezer expirent vite : l’état ne garde que l’identifiant Deezer et le client reçoit un jeton chiffré (AES-GCM, clé dérivée de `MAPPA_STORE_SECRET`) ; `/api/blindtest/audio?t=…` le déchiffre et redirige vers un extrait frais. Le titre, l’artiste et la pochette ne quittent le serveur qu’au dévoilement.
+
+Tests : `tests/blindtest.test.ts` et scénario dans `npm run test:integration`.
+
 ## Échecs et Dames
 
 Deux jeux à **deux joueurs** sur le même socle (`games/duel/`) : pendule réglable par l’hôte (libre, 3, 5, 10 ou 15 minutes, avec 0, 2 ou 5 secondes ajoutées par coup), proposition de nulle, abandon, revanche avec couleurs inversées. Les couleurs sont tirées au sort au premier lancement.
@@ -140,7 +150,7 @@ npm run test:integration
 MAPPA_TEST_URL=https://votre-domaine.vercel.app npm run test:integration
 ```
 
-L’intégration crée des salons de test nommés QA et vérifie 3 et 6 joueurs, les accès, les commandes simultanées, la confidentialité, les combats, la reconnexion et les commandes de l’hôte. Elle crée aussi une table Pioche pour vérifier le routage, la confidentialité des mains, la donne et la pioche, une table Grand Tour pour le routage, l’ordre caché des cartes, un lancer de dés et la confidentialité des échanges, et une table d’échecs et de dames pour le routage, les deux places et la légalité des coups. Elle vérifie aussi une table Poker : confidentialité, options, mises, déduplication, reconnexion et abandon. Elle couvre aussi le Blackjack : jeu solo, carte fermée du croupier, mises, paiements, identité et revanche, et le jeu oublié : factions, départ, abandon, résultat unique et revanche. Elle n’envoie rien à des personnes réelles. Les données de test expirent avec la rétention normale.
+L’intégration crée des salons de test nommés QA et vérifie 3 et 6 joueurs, les accès, les commandes simultanées, la confidentialité, les combats, la reconnexion et les commandes de l’hôte. Elle crée aussi une table Pioche pour vérifier le routage, la confidentialité des mains, la donne et la pioche, une table Grand Tour pour le routage, l’ordre caché des cartes, un lancer de dés et la confidentialité des échanges, et une table d’échecs et de dames pour le routage, les deux places et la légalité des coups. Elle vérifie aussi une table Poker : confidentialité, options, mises, déduplication, reconnexion et abandon. Elle couvre aussi le Blackjack : jeu solo, carte fermée du croupier, mises, paiements, identité et revanche, le jeu oublié : factions, départ, abandon, résultat unique et revanche, et le blind test : chanson secrète, lien audio, arrivée en cours de partie, essais privés, dévoilement et revanche. Elle n’envoie rien à des personnes réelles. Les données de test expirent avec la rétention normale.
 
 ## Déploiement
 

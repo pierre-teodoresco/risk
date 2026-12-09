@@ -126,6 +126,19 @@ export const GAMES: GameEntry[] = [
     accent: "#ff3fa4",
   },
   {
+    id: "blindtest",
+    name: "Blind test",
+    status: "live",
+    players: { min: 1, max: 8 },
+    minutes: { min: 10, max: 20 },
+    tagline: { fr: "Trois notes et tu l'as.", en: "Three notes and you've got it." },
+    pitch: {
+      fr: "Près de 400 tubes en 10 playlists : trouve l'artiste et le titre avant les autres.",
+      en: "Nearly 400 hits in 10 playlists: name the artist and title before anyone else.",
+    },
+    accent: "#e2566d",
+  },
+  {
     id: "loup-garou",
     name: "Loup-garou",
     status: "soon",

@@ -1,0 +1,2486 @@
+{
+ "playlists": [
+  {
+   "id": "hits-80",
+   "name": {
+    "fr": "Tubes des années 80",
+    "en": "80s hits"
+   },
+   "tracks": [
+    {
+     "id": 4603408,
+     "artist": "Michael Jackson",
+     "title": "Billie Jean",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 555639,
+     "artist": "Michael Jackson",
+     "title": "Thriller",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/92a024220a9532489c75c9d994835697/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 678336,
+     "artist": "Madonna",
+     "title": "Like a Virgin",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3836708e2d450cdaa61341112b972228/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 72194071,
+     "artist": "Cyndi Lauper",
+     "title": "Girls Just Want to Have Fun",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/48bcf7415317ec8dc1181ee55b4b0aeb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 664107,
+     "artist": "a-ha",
+     "title": "Take On Me",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4092324041,
+     "artist": "Queen",
+     "title": "Another One Bites the Dust",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4092326601,
+     "artist": "Queen",
+     "title": "Radio Ga Ga",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 858371,
+     "artist": "Europe",
+     "title": "The Final Countdown",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f27265df605c4bce229b0623e18f179a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 538660022,
+     "artist": "Bon Jovi",
+     "title": "Livin' on a Prayer",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1079668,
+     "artist": "Toto",
+     "title": "Africa",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/153332e88a14255a8c3d5959a5a21882/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 75981528,
+     "artist": "Whitney Houston",
+     "title": "I Wanna Dance with Somebody (Who Loves Me)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3142ddb39a5d0585b62268a3c56a72dc/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 15194531,
+     "artist": "Wham!",
+     "title": "Wake Me Up Before You Go-Go",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3c1858a4aa5d732a60c8cfcf424f24ef/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 664178,
+     "artist": "Prince",
+     "title": "Kiss",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6488e3e2ba3121f6e5c0b06a82c4effe/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 561836,
+     "artist": "Eurythmics",
+     "title": "Sweet Dreams (Are Made of This)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/364f0d4ea4b5452b59e6664b9e5480f0/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2234314,
+     "artist": "Tears for Fears",
+     "title": "Everybody Wants to Rule the World",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/586d7267038476352b759c0a36415d67/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 576431,
+     "artist": "Survivor",
+     "title": "Eye of the Tiger",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e66b5d3a40f69690c1633afb73cc590c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2514681,
+     "artist": "Dire Straits",
+     "title": "Money for Nothing",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0aeeab7a9ef9dcc03e3c6490f9bf822d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2896479041,
+     "artist": "Kim Wilde",
+     "title": "Cambodia",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/892ea2e3616b6e615b5d27272d68bda3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 14408104,
+     "artist": "Rick Astley",
+     "title": "Never Gonna Give You Up",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a37761cd98b72998ff1d8cbfedbf0863/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 134012978,
+     "artist": "Kenny Loggins",
+     "title": "Footloose",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fda8e610d5c116c28c0351355fc67208/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 62419007,
+     "artist": "Irene Cara",
+     "title": "Flashdance... What a Feeling",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7b3f6fd3ca6c036861f4e5cb8d7737f8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 646326522,
+     "artist": "Pat Benatar",
+     "title": "Love Is a Battlefield",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/34d25fa07ddc281e2ad26d797638a6cb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3120266,
+     "artist": "Tina Turner",
+     "title": "What's Love Got to Do with It",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2525864,
+     "artist": "The Police",
+     "title": "Every Breath You Take",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/316afdaed93c4a18cf730389648d03d6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 912486,
+     "artist": "U2",
+     "title": "With or Without You",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b255afa51b3c1af7872acb56da319c2d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 134036212,
+     "artist": "Phil Collins",
+     "title": "In the Air Tonight",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/73e6481676a8ab3e93f0f7b79a9cff68/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 532349,
+     "artist": "Bonnie Tyler",
+     "title": "Total Eclipse of the Heart",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9bc5fa03c897154eded3719e512567cc/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 602137972,
+     "artist": "Starship",
+     "title": "We Built This City",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/15cf311226db704fd9925c4362628ac8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3104486,
+     "artist": "Blondie",
+     "title": "Call Me",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/cdc9d8ba7d6f9d8c40c5389bb4577409/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3158150,
+     "artist": "Simple Minds",
+     "title": "Don't You (Forget About Me)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ceef18218a8d3e16eccd3ce195752cd8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2230592,
+     "artist": "Mylène Farmer",
+     "title": "Libertine",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6c40747bcd4b2aab6c10181fd994f3f3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1132150,
+     "artist": "Indochine",
+     "title": "L'aventurier",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/184c410ed1a734d985ae85211f7ab313/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 775737962,
+     "artist": "Étienne Daho",
+     "title": "Week-end à Rome",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/dfd539d8ac6f69f865eedd7996058530/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4393708141,
+     "artist": "Desireless",
+     "title": "Voyage, voyage",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3ca8935058516a47cc0f6d10680704c6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4108057,
+     "artist": "Images",
+     "title": "Les démons de minuit",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7db9815f0197eab20328b8ff4c98a8ad/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 7120489,
+     "artist": "Jean-Jacques Goldman",
+     "title": "Quand la musique est bonne",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e097e40cc3c1654acfa342db8cee4298/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3135726,
+     "artist": "Téléphone",
+     "title": "Un autre monde",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d86ac07c262af1932552f0ead253a974/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 886349,
+     "artist": "Daniel Balavoine",
+     "title": "L'Aziza",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fb63c8264233908a7462a3ac8c30cd6c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3785977732,
+     "artist": "Gold",
+     "title": "Capitaine abandonné",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d01567373bf8d7bae9c29237744ea033/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 552424,
+     "artist": "Peter & Sloane",
+     "title": "Besoin de rien, envie de toi",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5f4e8d0db929c0e845434cab67ee701a/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hits-90",
+   "name": {
+    "fr": "Tubes des années 90",
+    "en": "90s hits"
+   },
+   "tracks": [
+    {
+     "id": 3133738,
+     "artist": "Spice Girls",
+     "title": "Wannabe",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/18c4f2d9608910a2b8eb1835052e895b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 13141170,
+     "artist": "Backstreet Boys",
+     "title": "I Want It That Way",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d61eaad8f321ea876a5f5c7219aae892/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 540175,
+     "artist": "Britney Spears",
+     "title": "...Baby One More Time",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f685d32254a59b6162be0d1082ff8805/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 13791930,
+     "artist": "Nirvana",
+     "title": "Smells Like Teen Spirit",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 985745702,
+     "artist": "Oasis",
+     "title": "Wonderwall",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3786149242,
+     "artist": "Haddaway",
+     "title": "What Is Love",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3fb1136475de9b9159ab8ab9a3773ed4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3801448032,
+     "artist": "Dr. Alban",
+     "title": "It's My Life",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fb14c5fc2f70dd658f5035aeaaa6f39a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 89629797,
+     "artist": "Eiffel 65",
+     "title": "Blue (Da Ba Dee)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/03aaa3268500f38fe03588f7b25522dd/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1115044,
+     "artist": "Aqua",
+     "title": "Barbie Girl",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/89c2dae2b498dc9ca9151324d02eca2d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1802244617,
+     "artist": "Vengaboys",
+     "title": "We Like to Party! (The Vengabus)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3bf97ad2101a50f28e4b1ca8f13fc5c9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 13704591,
+     "artist": "Ricky Martin",
+     "title": "Livin' la Vida Loca",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f8e6944a9665236019347784149ce7c9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 434625962,
+     "artist": "Lou Bega",
+     "title": "Mambo No. 5 (A Little Bit Of...)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/83254823ee7c07af437ab0db991c798a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1075781,
+     "artist": "TLC",
+     "title": "No Scrubs",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6dd5f40e7688ba155a5ef557977e95d3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1584416372,
+     "artist": "Coolio",
+     "title": "Gangsta's Paradise",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a123b2c32996a8c8664a82cb4219ce0c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 789250,
+     "artist": "Alanis Morissette",
+     "title": "Ironic",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/191593fa5b96cd100998796195095c8f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 14552280,
+     "artist": "Celine Dion",
+     "title": "My Heart Will Go On",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/177346106112348e15ec4f9add0c1ef4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 7675403,
+     "artist": "Whitney Houston",
+     "title": "I Will Always Love You",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d071ab8d81111be6434c2f2cf372ab13/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1013792,
+     "artist": "Mariah Carey",
+     "title": "Fantasy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/98ab83037b73f9fab9d97b5644ea2668/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 136334560,
+     "artist": "R.E.M.",
+     "title": "Losing My Religion",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a968ed3814acb2ef8f3929b1bebcb42d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 952788,
+     "artist": "The Cranberries",
+     "title": "Zombie",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/36917cca6bd7098af00298bba28524a6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 24246391,
+     "artist": "No Doubt",
+     "title": "Don't Speak",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/97b81fddd1fa280adb7ebc41c5a255e6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 990761,
+     "artist": "Los del Rio",
+     "title": "Macarena",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/472a63e73ad7e23165f6945be2b0eee2/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 134706074,
+     "artist": "2 Unlimited",
+     "title": "No Limit",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/37e6834a65f160a58c3b58dc8a76d240/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3785942552,
+     "artist": "Snap!",
+     "title": "Rhythm Is a Dancer",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/cd6f76ab5186a962a3c6e16980a8db3b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3413806581,
+     "artist": "Corona",
+     "title": "The Rhythm of the Night",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0a4a28b6de4c5d517a8ac580dc6fa8e5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4096754,
+     "artist": "La Bouche",
+     "title": "Be My Lover",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/02f880e927fe2d0ea5c5c234ef0bd050/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 94676692,
+     "artist": "Ace of Base",
+     "title": "All That She Wants",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/599c31e92ab91c01f8fb889a96e54544/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 537991732,
+     "artist": "Shania Twain",
+     "title": "Man! I Feel Like a Woman!",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/74246a0cb90313ed6e81552b616e81eb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 869548,
+     "artist": "Fugees",
+     "title": "Killing Me Softly with His Song",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/db06562348299fb5b3bd9d0d8f5233d7/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 626417,
+     "artist": "Will Smith",
+     "title": "Men in Black",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e06e37cd6c0b10dde07ff71b4a95fc2a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 88685889,
+     "artist": "Hanson",
+     "title": "MMMBop",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/394c44c400a9786a9582a7fed308622e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3528163,
+     "artist": "Larusso",
+     "title": "Tu m'oublieras",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1304b43db2412a723e3bb883a00fa084/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3138729,
+     "artist": "Robbie Williams",
+     "title": "Angels",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5935312518318960f38f80409cf56d83/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 881109182,
+     "artist": "Ophélie Winter",
+     "title": "Dieu m'a donné la foi",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/faab48a87a5cb1d42743f8f57b0b2940/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3132726,
+     "artist": "Alain Souchon",
+     "title": "Foule sentimentale",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/beca67efc4b98663f08e2a3cf4d5c137/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2277531,
+     "artist": "Zebda",
+     "title": "Tomber la chemise",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ae8633f4d8b625aa64927c5ca72c2666/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2150228,
+     "artist": "Manau",
+     "title": "La tribu de Dana",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/61386ee14b64cf72cde1e98f34764f02/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1495554532,
+     "artist": "Lââm",
+     "title": "Chanter pour ceux qui sont loin de chez eux",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/46ea992dbcec9cf700225680bef4975f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 600876,
+     "artist": "Patrick Bruel",
+     "title": "Casser la voix",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f4b4e3c7fc96ffeda628a3ace2c86f84/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3471092231,
+     "artist": "Pascal Obispo",
+     "title": "Lucie",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/254659894af643a2140a896fecc323ca/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hits-2000",
+   "name": {
+    "fr": "Tubes des années 2000",
+    "en": "2000s hits"
+   },
+   "tracks": [
+    {
+     "id": 609244,
+     "artist": "Beyoncé",
+     "title": "Crazy in Love",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1ea1a631aa5235bbd0063643beb96fa8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 925106,
+     "artist": "Rihanna",
+     "title": "Umbrella",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/91276466fbc876d96be9e6926060af60/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 15391618,
+     "artist": "Britney Spears",
+     "title": "Toxic",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/8a2b95cda407d004d829831d20e2e20b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 88897841,
+     "artist": "Shakira",
+     "title": "Hips Don't Lie",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0e4b8c4332328521ec4ed16b4b9e26b1/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 628266,
+     "artist": "Outkast",
+     "title": "Hey Ya!",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f81783b6cc6030733cd475f820855562/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4619466,
+     "artist": "Black Eyed Peas",
+     "title": "I Gotta Feeling",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ea30377840f4ef9ac62406c5e16e9c4b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2603558,
+     "artist": "Lady Gaga",
+     "title": "Poker Face",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/cc24d60a998e1a296f0c22efa8ddffd2/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3098100,
+     "artist": "Kylie Minogue",
+     "title": "Can't Get You Out of My Head",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/786064c48201a628c6ac78028ab4d06f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 916424,
+     "artist": "Eminem",
+     "title": "Without Me",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ec3c8ed67427064c70f67e5815b74cef/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1141668,
+     "artist": "50 Cent",
+     "title": "In da Club",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/8f4dd4d8abf85ceda96b6b4adf217590/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2430338,
+     "artist": "Nelly Furtado",
+     "title": "Promiscuous",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/55a124e01e46d0aa494fc59afe53c639/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 15489383,
+     "artist": "Justin Timberlake",
+     "title": "SexyBack",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/615bb58abf2e5fd86741ed5311d364b1/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2176852,
+     "artist": "Amy Winehouse",
+     "title": "Rehab",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5772b495f0dcdf660d0fc88c4c38a3fa/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2794160,
+     "artist": "Gnarls Barkley",
+     "title": "Crazy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b332eee7b7a5430b352645e9a2a6afea/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 953097,
+     "artist": "The Killers",
+     "title": "Mr. Brightside",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ecff532dd84c6538099b58baefccb8fb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3157972,
+     "artist": "Coldplay",
+     "title": "Viva la Vida",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/eede3cd0dc3a5a87c7a5b1085b022e2d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 676183,
+     "artist": "Linkin Park",
+     "title": "In the End",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/033a271b5ec10842c287827c39244fb5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 80274512,
+     "artist": "Evanescence",
+     "title": "Bring Me to Life",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/56c02d3764f5a078ceecd27b64b7d789/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 15587465,
+     "artist": "Avril Lavigne",
+     "title": "Complicated",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1130d6301d5e87976279ea2f706fcc26/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 62118993,
+     "artist": "Kelly Clarkson",
+     "title": "Since U Been Gone",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4e96bc714cb67543de9b30461a2de88e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3169161,
+     "artist": "Katy Perry",
+     "title": "I Kissed a Girl",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ef17ef6218f9a5d42b2cbd5d4eeed25f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 365067,
+     "artist": "Leona Lewis",
+     "title": "Bleeding Love",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/884deb9902213e00195d3d696965b080/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 364292561,
+     "artist": "Sean Paul",
+     "title": "Get Busy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/19fca01d43b061d56ba1013220a77de5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3165861441,
+     "artist": "Daddy Yankee",
+     "title": "Gasolina",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d386e42d5c4dfb603e958371b79869f5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1411240392,
+     "artist": "O-Zone",
+     "title": "Dragostea Din Tei",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/75a7a0c9d2afaad5aaa4d67249eaea29/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2635211862,
+     "artist": "Bob Sinclar",
+     "title": "Love Generation",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7983c1296ee365cc3012eb69b321ab18/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 13839055,
+     "artist": "Benny Benassi",
+     "title": "Satisfaction",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/01aa9904ce5e2f8b45bf9d9c2e9519b6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 7949127,
+     "artist": "David Guetta",
+     "title": "Love Is Gone",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/09fad4abeda977564fa1a230c2a17cff/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1420536292,
+     "artist": "Shym",
+     "title": "Femme de couleur",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/db53ad8dab7a93e1c241b906ff3d3097/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2522542371,
+     "artist": "Lorie",
+     "title": "Près de moi",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/8be654f45b1baf5f4fd37407997046d0/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 880664,
+     "artist": "Jenifer",
+     "title": "Au soleil",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/eb6846c671cac0d276ee7951e631c0ef/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 790933,
+     "artist": "Christophe Maé",
+     "title": "On s'attache",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/213be29ac257cea4f89698f4e13b7b75/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 14338038,
+     "artist": "Grégoire",
+     "title": "Toi + Moi",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/151c574d77a675b2a2911716fd1e3adb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 797462542,
+     "artist": "Tragédie",
+     "title": "Hey oh",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/19e5938182550b6c814f8c896dcbb7a8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 614689,
+     "artist": "Kyo",
+     "title": "Le chemin",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/945b9d0b6641b3e111db0c409949dc8b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3386759271,
+     "artist": "Superbus",
+     "title": "Butterfly",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9fb63b724278486571afa61387140ca9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3437034,
+     "artist": "Diam's",
+     "title": "La boulette",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/05490ffeee00a99568b3189f6ab41e37/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 138782813,
+     "artist": "Corneille",
+     "title": "Parce qu'on vient de loin",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ef6f1a474883ea9d8be2b81a09853073/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 565420,
+     "artist": "Amel Bent",
+     "title": "Ma philosophie",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6a10abd77e2794541f2ad9836de961fa/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2427625,
+     "artist": "M. Pokora",
+     "title": "Elle me contrôle",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9e3542b3fb710255cf5e809394266ef1/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hits-2010",
+   "name": {
+    "fr": "Tubes des années 2010",
+    "en": "2010s hits"
+   },
+   "tracks": [
+    {
+     "id": 8086126,
+     "artist": "Adele",
+     "title": "Rolling in the Deep",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/dc1ce848d830ecc93521be5a78350364/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 701326562,
+     "artist": "Pharrell Williams",
+     "title": "Happy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a1939a9a40dc97ed404cc4597c6a32bc/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 92734438,
+     "artist": "Mark Ronson",
+     "title": "Uptown Funk",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3734366a73152d0367a83a4b09fd163f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 139470659,
+     "artist": "Ed Sheeran",
+     "title": "Shape of You",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/107c2b43f10c249077c1f7618563bb63/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 623698142,
+     "artist": "Luis Fonsi",
+     "title": "Despacito",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 60726278,
+     "artist": "PSY",
+     "title": "Gangnam Style",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/45e4493fcc15997085491debddcf049e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 14993990,
+     "artist": "Gotye",
+     "title": "Somebody That I Used to Know",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/875e28fbbb3a7b381ffd5839b5905445/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 17826508,
+     "artist": "Carly Rae Jepsen",
+     "title": "Call Me Maybe",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d59ba2295d91292a8bcb372bad9d88be/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 12565420,
+     "artist": "LMFAO",
+     "title": "Party Rock Anthem",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/63278375978f200fb751cd63624151bb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 70266756,
+     "artist": "Avicii",
+     "title": "Wake Me Up",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ec97306735b46ec334e0ce562290775b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 66609426,
+     "artist": "Daft Punk",
+     "title": "Get Lucky",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/bc49adb87758e0c8c4e508a9c5cce85d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 14525574,
+     "artist": "Rihanna",
+     "title": "We Found Love",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5199f89d5113a83b5086463d5d0c9415/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 62724015,
+     "artist": "Bruno Mars",
+     "title": "Locked Out of Heaven",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2ae8e9f1714cc6cc9393f7873008f45c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 89077555,
+     "artist": "Taylor Swift",
+     "title": "Shake It Off",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/68b4e986958b17f05b062ffa8d7ae114/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 71645431,
+     "artist": "Katy Perry",
+     "title": "Roar",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fe781ecd9879a82beed80f6d3e80745b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 63510358,
+     "artist": "Imagine Dragons",
+     "title": "Radioactive",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7e8314f4280cffde363547a495a260bc/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 61424045,
+     "artist": "Macklemore & Ryan Lewis",
+     "title": "Thrift Shop",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/238f1c36e8445fd162d1d53b8181ecb5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 79587580,
+     "artist": "Sia",
+     "title": "Chandelier",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4275db12f5e284b3c2f3e20726187b64/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 106506516,
+     "artist": "The Weeknd",
+     "title": "Can't Feel My Face",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/eea9f7fc913300e40307a0ff70dc73cf/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 112662366,
+     "artist": "Justin Bieber",
+     "title": "Sorry",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/340283aafac320864b207c420124ee46/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 113876568,
+     "artist": "Major Lazer",
+     "title": "Lean On",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fde2708e9cdbcdb9b6286c4852db3e74/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 78098991,
+     "artist": "OMI",
+     "title": "Cheerleader",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7f8e1e80d7b9d66ffddf7f457375ccf7/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4601933,
+     "artist": "Lady Gaga",
+     "title": "Bad Romance",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/113b8636fb6571bd9d6a50a5fe9b37ff/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 12724819,
+     "artist": "Maroon 5",
+     "title": "Moves like Jagger",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/86fb42ca017f0266d0885c1bede988bf/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 68473089,
+     "artist": "Shakira",
+     "title": "Waka Waka (This Time for Africa)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f32ed89fa129b1da7e2b5bb6cdec6980/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 88936747,
+     "artist": "Calvin Harris",
+     "title": "Summer",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a72e5db10e9168cd6f5065fbe750cdbb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 6297555,
+     "artist": "Stromae",
+     "title": "Alors on danse",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 69879250,
+     "artist": "Stromae",
+     "title": "Papaoutai",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/914db9146f330d0a2969d157872da5eb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 74427067,
+     "artist": "Indila",
+     "title": "Dernière danse",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6efb3506ac68e18e23d8f62d8b38ebfb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 106095102,
+     "artist": "Gims/Maître Gims",
+     "title": "Sapés comme jamais",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a3878ba440ebc7e2d74c9454bfa21405/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 98356864,
+     "artist": "Kendji Girac",
+     "title": "Andalouse",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2d12f5b9d7d01aa4e96046e3b2317450/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3260573291,
+     "artist": "Louane",
+     "title": "Avenir",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/990bf2180240180a175ef5a316857aaa/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 909285672,
+     "artist": "Christine and the Queens",
+     "title": "Tilted",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f60372162becc1a5899426fffe7e6273/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 17199784,
+     "artist": "Zaz",
+     "title": "Je veux",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e1b8d63c75b2e36eaa5586ca9b8da1dd/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 76395840,
+     "artist": "Black M",
+     "title": "Sur ma route",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b0c4fd4010f56d305bcb5bd65afb90b3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 605642492,
+     "artist": "Vianney",
+     "title": "Je te déteste",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ebdb24a879cc7349db8e04e7071b889b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 132479808,
+     "artist": "Julien Doré",
+     "title": "Le lac",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a587dce212f2d74edeecbb40a6f4fc32/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 546875562,
+     "artist": "Angèle",
+     "title": "La thune",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4a2360324af313f73b56fd1f7faaac88/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 576851222,
+     "artist": "Aya Nakamura",
+     "title": "Djadja",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/41fc3e7a3430f3a5e1c1780b57c3147f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 422283402,
+     "artist": "Bigflo & Oli",
+     "title": "Dommage",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/488600fe310b0efbd91f6f99fb176032/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hits-2020",
+   "name": {
+    "fr": "Hits d'aujourd'hui",
+    "en": "Today's hits"
+   },
+   "tracks": [
+    {
+     "id": 908604612,
+     "artist": "The Weeknd",
+     "title": "Blinding Lights",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1124841682,
+     "artist": "Dua Lipa",
+     "title": "Levitating",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1703487577,
+     "artist": "Harry Styles",
+     "title": "As It Was",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b0e936124f59e669ddba02ebe5893f95/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1378342592,
+     "artist": "Olivia Rodrigo",
+     "title": "drivers license",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e68da86fd7976135c2d2d1715afaef7c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2105158337,
+     "artist": "Miley Cyrus",
+     "title": "Flowers",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/98610629a40996b61b3d24bd5ab8c2e1/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1040154662,
+     "artist": "Glass Animals",
+     "title": "Heat Waves",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/04ea51c6eb90a6208f2e47da861cf1a5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1283264142,
+     "artist": "Lil Nas X",
+     "title": "MONTERO (Call Me By Your Name)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fc939e4030254f80bd90b616f2a1d0a6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 797228462,
+     "artist": "Doja Cat",
+     "title": "Say So",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1e0d4359a328f8b0ea3563e8623a09aa/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 655095912,
+     "artist": "Billie Eilish",
+     "title": "bad guy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1818665207,
+     "artist": "Lizzo",
+     "title": "About Damn Time",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5dbe778e49b66641d85cc59425a7e0ee/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2173954687,
+     "artist": "Kate Bush",
+     "title": "Running Up That Hill (A Deal With God)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/22fedaf5d2b0ac8977b93bc1db7a4a2a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 437046332,
+     "artist": "Måneskin",
+     "title": "Beggin'",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/355a389b0f2d8766e66fb17e0f9dee01/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2743578151,
+     "artist": "Sabrina Carpenter",
+     "title": "Espresso",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e3221287a77eb262944e6528766eeba4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 739870792,
+     "artist": "Tones and I",
+     "title": "Dance Monkey",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5636a569737f8dad9a928f3d907c493a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2055292027,
+     "artist": "SZA",
+     "title": "Kill Bill",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/328d68300e654b21831b261e413780e0/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2610711672,
+     "artist": "Benson Boone",
+     "title": "Beautiful Things",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ab1ae3011977aa3c7f0a5f025a99cac9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2319265555,
+     "artist": "Teddy Swims",
+     "title": "Lose Control",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fb2f549900acdfaefeee8c718e42037b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1741494317,
+     "artist": "Bad Bunny",
+     "title": "Tití Me Preguntó",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b29d1070377b784384c2456093f96a66/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2103405097,
+     "artist": "Shakira/Bizarrap",
+     "title": "Bzrp Music Sessions, Vol. 53/Bzrp 53/Session 53",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f9ed244c2c1f20374e15eb27be63ee57/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3050380851,
+     "artist": "Rosé",
+     "title": "APT.",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/258e6042338ce64bb4157c0c94b232ac/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2728070371,
+     "artist": "Chappell Roan",
+     "title": "Good Luck, Babe!",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/377470fb0413c43587769a7dea37f691/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2801558052,
+     "artist": "Billie Eilish",
+     "title": "BIRDS OF A FEATHER",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1976903157,
+     "artist": "Taylor Swift",
+     "title": "Anti-Hero",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f571cb780b339ec087201b1cea53c3d9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2525537871,
+     "artist": "Dua Lipa",
+     "title": "Houdini",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/12c05200e9097af48e0ad4fc259cee25/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 576851252,
+     "artist": "Aya Nakamura",
+     "title": "Pookie",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/41fc3e7a3430f3a5e1c1780b57c3147f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1573406502,
+     "artist": "Angèle",
+     "title": "Bruxelles je t'aime",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/489741df6a97079ffb929c7c7cb9279a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1522205252,
+     "artist": "Stromae",
+     "title": "Santé",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ea32978a486c2716ac00d3473c072ce7/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1798370057,
+     "artist": "Gazo",
+     "title": "DIE",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2bcbcb5b54085e978f3c7f7f34a80c1f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1759430967,
+     "artist": "Tiakola",
+     "title": "Meuda",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e760d4c6154c45759ebd2b8c0091c61d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 74427069,
+     "artist": "Indila",
+     "title": "Love Story",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6efb3506ac68e18e23d8f62d8b38ebfb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2642921822,
+     "artist": "Pierre Garnier",
+     "title": "Ceux qu'on était",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/baa90f22946e96de73fa5c493dce7b98/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1682630947,
+     "artist": "Santa",
+     "title": "Popcorn salé",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/adce6df9d2ec9c2af18ff613700c4f5e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2206500507,
+     "artist": "Zaho de Sagazan",
+     "title": "La symphonie des éclairs",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2c7ce4b94a6f8472baf2f88597e84dbd/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2530801451,
+     "artist": "Slimane",
+     "title": "Mon amour",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7260a959ce82f5babbca5061c487ff8c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3045169941,
+     "artist": "Gims",
+     "title": "Ciel",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/44085ed4a534386f2baef3fac0c4333d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3005445881,
+     "artist": "Theodora",
+     "title": "KONGOLESE SOUS BBL",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/da1fb5547a8611b3d258d1dd3efee3f2/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3045428971,
+     "artist": "Joé Dwèt Filé",
+     "title": "4 Kampé",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2784eda09741a580d499d04944183f70/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1899060227,
+     "artist": "Djo",
+     "title": "End of Beginning",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/48703808be05c3bb3c5deff2efd2ec9e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2704610682,
+     "artist": "Hozier",
+     "title": "Too Sweet",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7a7c512b717a4aa7452f3c3e46675322/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3047560351,
+     "artist": "Gracie Abrams",
+     "title": "That's So True",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/967769c4612d74e8f5c7da8798b28e13/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "rap-fr",
+   "name": {
+    "fr": "Rap français",
+    "en": "French rap"
+   },
+   "tracks": [
+    {
+     "id": 91045659,
+     "artist": "IAM",
+     "title": "Je danse le Mia",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/58a21bd1439562f3184442891a11ffe1/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 870853,
+     "artist": "NTM",
+     "title": "Laisse pas traîner ton fils",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/529623a3281a7709098859887ddfa467/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1410517042,
+     "artist": "MC Solaar",
+     "title": "Bouge de là",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/acbadc3eaf25a56c0cd3427a26f8e7a4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3134133,
+     "artist": "Doc Gynéco",
+     "title": "Né ici",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d341f51cee249dafd63447c63797c000/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 133165774,
+     "artist": "Booba",
+     "title": "DKR",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d3126db67a135412c4a3a4f1350a8f86/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 369711491,
+     "artist": "Booba",
+     "title": "Pitbull",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7fa62027aafd910591ac2ab292fbfbf3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3097549,
+     "artist": "Rohff",
+     "title": "Qui est l'exemple ?",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/43fe968a6110a9cdd11c880ad2be42f3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 15044236,
+     "artist": "Sniper",
+     "title": "Gravé dans la roche",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/83bc8101edb3554b2e2a284b87005d57/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3437460,
+     "artist": "Diam's",
+     "title": "DJ",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fa2a5fe991d3373585a04662d7e3aea4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 16186932,
+     "artist": "Sexion d'Assaut",
+     "title": "Avant qu'elle parte",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0c568e8b0acbf4ff0c805c4ec0ea810a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 13789085,
+     "artist": "Orelsan",
+     "title": "La terre est ronde",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/df92a3f9eece374346452bea687278f1/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 414838122,
+     "artist": "Orelsan",
+     "title": "Basique",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a73297e3ab7ccacfba29d7b958a28fe6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 101764813,
+     "artist": "Nekfeu",
+     "title": "On verra",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/beb388822ee34e78a0e30c0436c6a299/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 653159322,
+     "artist": "PNL",
+     "title": "Au DD",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ff5caf314549e1cff1960c5b2acfd384/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 132123630,
+     "artist": "PNL",
+     "title": "Onizuka",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3722b6f876813ecf4bdf75443bf02da1/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 132434634,
+     "artist": "Jul",
+     "title": "Tchikita",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/50c3fbf871362f2fe45c9c1c4f25ce5c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 112736694,
+     "artist": "SCH",
+     "title": "Champs-Élysées",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 898651622,
+     "artist": "Ninho",
+     "title": "Lettre à une femme",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b351f0e935c9c3901f8d893b92ab952a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 408868832,
+     "artist": "Niska",
+     "title": "Réseaux",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e8d42b1801bee58f6f4ca312667b7d84/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 354918041,
+     "artist": "Damso",
+     "title": "Macarena",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/79ba3cd515942d1dc62f49f859a374fd/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 583177742,
+     "artist": "Lomepal",
+     "title": "Trop beau",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a3fe9416859bed917f91aaa720aab1a5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4336138922,
+     "artist": "Vald",
+     "title": "Désaccordé",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f115d098a9abd5f05770eada41e7afca/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 576822202,
+     "artist": "Soprano",
+     "title": "Cosmo",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/61a126ecfaebe0a924e4c894928e0583/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 125089724,
+     "artist": "Alonzo",
+     "title": "Binta",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3b364b61e379b936fa37cce75e6995ec/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1253711502,
+     "artist": "Naps",
+     "title": "La kiffance",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0846f00620ad172c934e89bcad774388/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1798370057,
+     "artist": "Gazo",
+     "title": "Die",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2bcbcb5b54085e978f3c7f7f34a80c1f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 639467592,
+     "artist": "Hamza",
+     "title": "Paradise",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/64eef4026816d404a6b1217fb773d52d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 71678124,
+     "artist": "Kaaris",
+     "title": "Zoo",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1592d2a42e992da187cb70f12994677d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 84310967,
+     "artist": "Lacrim",
+     "title": "Corleone",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7be1153571325426f014c2d44de51747/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 64346863,
+     "artist": "La Fouine",
+     "title": "Ma meilleure",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9243777bd36610437d2e4e1de206ec39/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 15904504,
+     "artist": "Psy 4 de la Rime",
+     "title": "Le son des bandits",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ed8ce8fa82a7f9d59a3510ea3dd8ea2e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 75212311,
+     "artist": "Fonky Family",
+     "title": "Art de rue",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3631c8cdbead3d34e48d3e41c551bb5f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 483173622,
+     "artist": "Oxmo Puccino",
+     "title": "J'ai mal au mic",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/185c173bd3a7f02fef18ab123373f886/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 365936471,
+     "artist": "Kery James",
+     "title": "Le combat continue",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d102406ff7e881c55e0cbb5b8afdc6b0/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 664661662,
+     "artist": "Tiakola",
+     "title": "Mélodie",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/cc0561bf42167ab97099b266267687ba/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 828076942,
+     "artist": "Heuss L'enfoiré",
+     "title": "Moulaga",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/bab40e9924a7f59b61adc32aca991562/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 597230672,
+     "artist": "Dinos",
+     "title": "Helsinki",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3879f31df7e8df64d7f427b180dd67a2/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1393203982,
+     "artist": "Jul",
+     "title": "La zone",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/bbbdd300b8ac1211d4af1278f5cab52f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 714021812,
+     "artist": "Bigflo & Oli",
+     "title": "Plus tard",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/65f77ac782fa189e478850afb45b6d8a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3023551771,
+     "artist": "Werenoi",
+     "title": "Chemin d'or",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/cdb993c0e8fecc02201993b432d72f96/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "chanson-fr",
+   "name": {
+    "fr": "Chanson française",
+    "en": "French classics"
+   },
+   "tracks": [
+    {
+     "id": 561685,
+     "artist": "Joe Dassin",
+     "title": "Les Champs-Élysées",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/97672f0531b1e9f65473ae20eeab84b6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 561683,
+     "artist": "Joe Dassin",
+     "title": "L'été indien",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/97672f0531b1e9f65473ae20eeab84b6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 793796,
+     "artist": "Claude François",
+     "title": "Alexandrie Alexandra",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3e0f2294ca0604a1cd40e2fcb51905e9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1090312,
+     "artist": "Claude François",
+     "title": "Comme d'habitude",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/832c2b7f55cbf8f563734e52df8aaf33/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 882920,
+     "artist": "Michel Sardou",
+     "title": "Les lacs du Connemara",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e53e5f3d98300714b72dbe6903292035/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 921379,
+     "artist": "Johnny Hallyday",
+     "title": "Allumer le feu",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e2cdcae076cf912ccf8b55eef4bd020f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 14113667,
+     "artist": "Johnny Hallyday",
+     "title": "Que je t'aime",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d2981a54a1c573fc1f3e393da9a7e511/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 46251471,
+     "artist": "France Gall",
+     "title": "Ella, elle l'a",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/42e4896decb76161c7551096a954f308/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 46280471,
+     "artist": "Michel Berger",
+     "title": "Quelques mots d'amour",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/63f38e23e016e4a83c1bb9c49622be99/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1149273,
+     "artist": "Dalida",
+     "title": "Laissez-moi danser",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4cfc8bcd5bc2582ab7d993f4f393e53e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 740773,
+     "artist": "Sheila",
+     "title": "Spacer",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1d03314a211cfe672ce5b887226d23f3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 539703,
+     "artist": "Jacques Dutronc",
+     "title": "Et moi, et moi, et moi",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/067814374ad1ea636aea48e2545110cd/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 119874134,
+     "artist": "Serge Gainsbourg",
+     "title": "Je t'aime... moi non plus",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/081ec099bb912538c513fddd1577a132/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3413187,
+     "artist": "Charles Aznavour",
+     "title": "La bohème",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4a745ed02e6678ab0e1f85ad45f3d701/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 73693857,
+     "artist": "Édith Piaf",
+     "title": "La vie en rose",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6e6dde2c332dcb75e76f302f19de636c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3156614,
+     "artist": "Édith Piaf",
+     "title": "Non, je ne regrette rien",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/027a79885c0c4ce70cb058c35128634b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2296855,
+     "artist": "Jacques Brel",
+     "title": "Ne me quitte pas",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d415b2d0462a550ef192995fc124e9d6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 5151905,
+     "artist": "Renaud",
+     "title": "Mistral gagnant",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/83a7a070a8239c8d479fe2eb7ee38408/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 551991,
+     "artist": "Francis Cabrel",
+     "title": "Petite Marie",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fec7b3911430fde79d3de8fdc9a7c4c4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 137258736,
+     "artist": "Michel Polnareff",
+     "title": "On ira tous au paradis",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ce31cfdec0853b4aac2d034d820d69ac/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2434861,
+     "artist": "Gilbert Montagné",
+     "title": "On va s'aimer",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/71d03ce006c61a15f4284c9598757cdf/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4077573,
+     "artist": "Patrick Hernandez",
+     "title": "Born to Be Alive",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d91935d8fd0fddaeb39d460dc31fe651/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 632222,
+     "artist": "Laurent Voulzy",
+     "title": "Rockollection",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d2ae7b12caf0899d5f1631f226eaa2d0/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2246521,
+     "artist": "Alain Souchon",
+     "title": "Allô maman bobo",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d7e4efc2991a5ffa61a53c42c82e26dd/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3786034662,
+     "artist": "Michel Fugain",
+     "title": "Une belle histoire",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a73eb3fa9e4b8b55b064fc76970ee7a3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 70659551,
+     "artist": "Nino Ferrer",
+     "title": "Le Sud",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/004d9f96c8f02a024e1fd0e7b011144e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1849978827,
+     "artist": "Cookie Dingler",
+     "title": "Femme libérée",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fd499753041418dde09751689ab533d7/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 730166752,
+     "artist": "Jean-Jacques Goldman",
+     "title": "Je te donne",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/498b95a47915689feda513c76839a86e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4762933,
+     "artist": "Céline Dion",
+     "title": "Pour que tu m'aimes encore",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/bc5cd6526b7b34cfc0eb5a6ed46b5524/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 984192,
+     "artist": "Florent Pagny",
+     "title": "Savoir aimer",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/43f4378346590f05078f47ed80d5a142/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 132629150,
+     "artist": "Calogero",
+     "title": "En apesanteur",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/91de997e6603ab936f999414be5412c2/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 983238,
+     "artist": "Louise Attaque",
+     "title": "J't'emmène au vent",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0b2be6637d8afd3dfc1bc77d5585054f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 14352333,
+     "artist": "Noir Désir",
+     "title": "Le vent nous portera",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5291da37fe7d88caa8f7b80c08a3ee0c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 355774881,
+     "artist": "Les Rita Mitsouko",
+     "title": "Marcia Baila",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2634d7a41d773facd64fca07b84ba5e5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2202840,
+     "artist": "Vanessa Paradis",
+     "title": "Joe le taxi",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/54f063f0537cdf9243e752814f9a1aef/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2425807,
+     "artist": "Mylène Farmer",
+     "title": "Désenchantée",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f905141f169ecf733b9540393778c3f5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 870090,
+     "artist": "Indochine",
+     "title": "J'ai demandé à la lune",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9675b4e3f8831b8dd027b78d97903727/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3135725,
+     "artist": "Téléphone",
+     "title": "Ça (c'est vraiment toi)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d86ac07c262af1932552f0ead253a974/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2177262,
+     "artist": "Axel Bauer",
+     "title": "Éteins la lumière",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/275385ef53d8c7e3aba39f33fa9cb0b4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3435031,
+     "artist": "Gérald De Palmas/De Palmas",
+     "title": "Sur la route",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2edf5ee5ac26c7f1ba649c96ed0bc05c/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "disney",
+   "name": {
+    "fr": "Disney et films d'animation",
+    "en": "Disney & animated films"
+   },
+   "artistLabel": {
+    "fr": "Film",
+    "en": "Movie"
+   },
+   "tracks": [
+    {
+     "id": 72427143,
+     "artist": "La Reine des neiges/Frozen",
+     "title": "Libérée, délivrée/Let It Go",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a81e4dda1a1a75f0e742247760e66f79/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 803932592,
+     "artist": "La Reine des neiges 2/Frozen 2",
+     "title": "Into the Unknown/Dans un autre monde",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/bf38ba918f72837998b7c8918846ad43/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 72371923,
+     "artist": "La Reine des neiges/Frozen",
+     "title": "Do You Want to Build a Snowman?/Je voudrais un bonhomme de neige",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f669aa7623ad8af5fbeb5a196346013a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 24307621,
+     "artist": "Le Roi Lion/The Lion King",
+     "title": "Hakuna Matata",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/bc1d8aee799295e81943ff4b7878296d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 81105456,
+     "artist": "Le Roi Lion/The Lion King",
+     "title": "Circle of Life/L'histoire de la vie",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ec88571537fa93f94faed58875e729f7/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3117869,
+     "artist": "Le Roi Lion/The Lion King",
+     "title": "Can You Feel the Love Tonight/L'amour brille sous les étoiles",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/800bb546d0f86e60bccdb093b8664f6c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 145187392,
+     "artist": "La Petite Sirène/The Little Mermaid",
+     "title": "Under the Sea/Sous l'océan",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/af5e46eeee7bd76c205845efa56f9d10/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 145187390,
+     "artist": "La Petite Sirène/The Little Mermaid",
+     "title": "Part of Your World/Partir là-bas",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/af5e46eeee7bd76c205845efa56f9d10/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1030914,
+     "artist": "Aladdin",
+     "title": "A Whole New World/Ce rêve bleu",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0b337444756545c537794d1126b6c6b9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 120917660,
+     "artist": "Aladdin",
+     "title": "Friend Like Me/Je suis ton meilleur ami",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/c6d6541f3be22f43be5fc3754e955b33/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 561875132,
+     "artist": "Tarzan",
+     "title": "You'll Be in My Heart/Toujours dans mon cœur",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6f48385948df5ed9a8e00c647a87e3a9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 136349848,
+     "artist": "Vaiana/Moana",
+     "title": "How Far I'll Go/Le bleu lumière",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/846f7d5f33ade67c54841ae1db6756ef/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 136349854,
+     "artist": "Vaiana/Moana",
+     "title": "You're Welcome/Pour les hommes",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/846f7d5f33ade67c54841ae1db6756ef/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1550821762,
+     "artist": "Encanto",
+     "title": "We Don't Talk About Bruno/On ne parle pas de Bruno",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/544f44cd8f85e39223f29cec37a5446e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1550821752,
+     "artist": "Encanto",
+     "title": "Surface Pressure/Sous pression",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/544f44cd8f85e39223f29cec37a5446e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 696962792,
+     "artist": "Toy Story",
+     "title": "You've Got a Friend in Me/Je suis ton ami",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/8db611b3f6e9e3b846413fc566267cb2/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 130320340,
+     "artist": "Le Livre de la jungle/The Jungle Book",
+     "title": "I Wan'na Be Like You/Être un homme comme vous",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d593a4382a5986d9da0473f1f360ce3e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 130320338,
+     "artist": "Le Livre de la jungle/The Jungle Book",
+     "title": "The Bare Necessities/Il en faut peu pour être heureux",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d593a4382a5986d9da0473f1f360ce3e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2381496005,
+     "artist": "La Belle et la Bête/Beauty and the Beast",
+     "title": "Beauty and the Beast/Histoire éternelle/Tale as Old as Time",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/cbfeae91fd61de847decf501bd18ab1d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 7599985,
+     "artist": "Raiponce/Tangled",
+     "title": "I See the Light/Je vois la lumière/Où est la vraie lumière",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/27846b712e4c2b5f00da3f8e2723a273/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1377537502,
+     "artist": "Mulan",
+     "title": "Reflection/Réflexion",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/384e9463b7be3d9ba8bdb2d989af9872/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3118641,
+     "artist": "Pocahontas",
+     "title": "Colors of the Wind/L'air du vent",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/de4597bafe425099b7a4f7a55647062d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 534375642,
+     "artist": "La Princesse et la Grenouille/The Princess and the Frog",
+     "title": "Almost There/Au bout du rêve",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fcd731f6c0d9e9028fdf337b6f07a581/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 917717,
+     "artist": "Shrek",
+     "title": "All Star",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/34a4542cb4e8a54639674ed6aab1bd65/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 917741,
+     "artist": "Shrek",
+     "title": "I'm a Believer",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/34a4542cb4e8a54639674ed6aab1bd65/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3118718,
+     "artist": "Mary Poppins",
+     "title": "Supercalifragilisticexpialidocious",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d1e2d91e20a7abd762ec02966ab5120a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 677778432,
+     "artist": "Pinocchio",
+     "title": "When You Wish Upon a Star/Quand on prie la bonne étoile",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a75e57040c3444afc73542bc04fc37a1/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 439116232,
+     "artist": "Les Aristochats/The Aristocats",
+     "title": "Everybody Wants to Be a Cat/Tout le monde veut devenir un cat",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5b86632887f509c2068afa4032865857/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 701326562,
+     "artist": "Moi, moche et méchant/Despicable Me",
+     "title": "Happy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a1939a9a40dc97ed404cc4597c6a32bc/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 112338582,
+     "artist": "Cendrillon/Cinderella",
+     "title": "Bibbidi-Bobbidi-Boo",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/98e760097bcce4da90fef322a927a1ca/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 424600092,
+     "artist": "Coco",
+     "title": "Remember Me/Ne m'oublie pas",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f50ebfc15c739c4e4effee2c94bec9a8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3191609,
+     "artist": "Frère des ours/Brother Bear",
+     "title": "On My Way",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9865fdeb31dbd6cf86be6f78602c124a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2536769101,
+     "artist": "Wish",
+     "title": "This Wish/Un vœu",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4073973dac1f7dfcb02cb42f8678c579/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 24185421,
+     "artist": "Les Indestructibles/The Incredibles",
+     "title": "The Incredits/The Incredibles",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0ddd9ee662384fb72bf55cd043700d45/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3852711,
+     "artist": "Là-haut/Up",
+     "title": "Married Life",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/31c161bbcda18efb550c1b620102ff56/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 586860862,
+     "artist": "Zootopie/Zootopia",
+     "title": "Try Everything",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6df9a9eaf07ea8a09578f3bba257dcd9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 124237488,
+     "artist": "Les Trolls/Trolls",
+     "title": "Can't Stop the Feeling!",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/209aa560e3b5fbe679e91887fc0c7332/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 90894693,
+     "artist": "Madagascar",
+     "title": "I Like to Move It",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/8d4f32ef4b024fee2abf11c9ba4c63a2/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "films",
+   "name": {
+    "fr": "Films et séries",
+    "en": "Movies & TV"
+   },
+   "tracks": [
+    {
+     "id": 14552280,
+     "artist": "Celine Dion",
+     "title": "My Heart Will Go On",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/177346106112348e15ec4f9add0c1ef4/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 7675403,
+     "artist": "Whitney Houston",
+     "title": "I Will Always Love You",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d071ab8d81111be6434c2f2cf372ab13/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 93592720,
+     "artist": "Bill Medley",
+     "title": "(I've Had) The Time of My Life",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/79ea902acd3fe51180952ac897f22bd8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 576431,
+     "artist": "Survivor",
+     "title": "Eye of the Tiger",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e66b5d3a40f69690c1633afb73cc590c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 969252,
+     "artist": "Ray Parker Jr.",
+     "title": "Ghostbusters",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4201e26250029b62d4dfa76ad503a01b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3116046,
+     "artist": "Huey Lewis & The News",
+     "title": "The Power of Love",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/947835de11de3edaf23440d0078b0a92/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 7675051,
+     "artist": "Kenny Loggins",
+     "title": "Danger Zone",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/021a1143e9f19493379b8cf01fa1c7c5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3158150,
+     "artist": "Simple Minds",
+     "title": "Don't You (Forget About Me)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ceef18218a8d3e16eccd3ce195752cd8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1182159,
+     "artist": "Bryan Adams",
+     "title": "(Everything I Do) I Do It for You",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d7d28861a72ecb30a7676ec38db05907/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 561856742,
+     "artist": "Lady Gaga",
+     "title": "Shallow",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/88a8288e14f61ffa39c14ac2ef9210d8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 82715364,
+     "artist": "Adele",
+     "title": "Skyfall",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/81e6d7baa7f47b804704922412e7a014/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 877873612,
+     "artist": "Billie Eilish",
+     "title": "No Time To Die",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5c8b9fe62c67cb0257ea76bcdf4ee06f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1109731,
+     "artist": "Eminem",
+     "title": "Lose Yourself",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e2b36a9fda865cb2e9ed1476b6291a7d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 95813354,
+     "artist": "Wiz Khalifa",
+     "title": "See You Again",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9411ab46dfc749311f7bbfd7398b7251/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 137727927,
+     "artist": "Ryan Gosling",
+     "title": "City of Stars",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6693e6ad39c44db8a408375aded07d5d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 781563062,
+     "artist": "John Travolta",
+     "title": "You're the One That I Want",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/337355fa64d7bb7cb64dec282415488d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 139138743,
+     "artist": "Bee Gees",
+     "title": "Stayin' Alive",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/abf272cffad9fb2b1552421ac6fac9c2/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3148811,
+     "artist": "Dick Dale",
+     "title": "Misirlou",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/dd5b034e7ebd047dc7a02a8ab5e5d7a8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 550518,
+     "artist": "Ram Jam",
+     "title": "Black Betty",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/34049fbca4684b1e3c69cd2190237a42/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 9581200,
+     "artist": "Gary Jules",
+     "title": "Mad World",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2809b512db0fe43979d4ea8e5505fb97/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 769477,
+     "artist": "The Rembrandts",
+     "title": "I'll Be There for You",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fb6f0ec1ddb0dcc34df95fa186b668a3/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 688198982,
+     "artist": "Will Smith",
+     "title": "The Fresh Prince of Bel-Air",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d50d4b9f208497bffb7cd237900aa78d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 870041,
+     "artist": "Wheatus",
+     "title": "Teenage Dirtbag",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d49aa5d2e2917a46f6d1ad1fb7c2584b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 98086362,
+     "artist": "Jessie J",
+     "title": "Flashlight",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ba9473b29bc0b165fd1604983fb6318b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2364462315,
+     "artist": "Ludwig Göransson",
+     "title": "Can You Hear the Music",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/8774051022c7ae33d0f2753a4280deb9/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 6524423,
+     "artist": "Hans Zimmer",
+     "title": "Time",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/937f53e1a199b4d3bd34deccc9f1fe1a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1762557537,
+     "artist": "Hans Zimmer",
+     "title": "He's a Pirate",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/101a21fe711e90496520563c2ba56e45/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 493896702,
+     "artist": "John Williams",
+     "title": "Star Wars Main Title",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e43599da9e47c54ffb8f6b503e1be4a8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3089012,
+     "artist": "Ennio Morricone",
+     "title": "The Good, the Bad and the Ugly",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/de1b27f01ec86cd6afc65c1591313c1e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 41319291,
+     "artist": "Vangelis",
+     "title": "Chariots of Fire",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a2e4de79f8470c371143241659cdb9b0/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1412033732,
+     "artist": "Yann Tiersen",
+     "title": "Comptine d'un autre été, l'après-midi",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2fd533a88df88d36f213759a51d13afb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 80538212,
+     "artist": "Harold Faltermeyer",
+     "title": "Axel F",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/659600e8054e5ad3c5594a18cffc9bc8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 117729466,
+     "artist": "Ramin Djawadi",
+     "title": "Game of Thrones",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4ce4670f1bfa1773cb2f068c43d2a7d1/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 130871168,
+     "artist": "Kyle Dixon",
+     "title": "Stranger Things",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0c3b635d809633aaaa76c88eedca9090/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3127387,
+     "artist": "Bobby McFerrin",
+     "title": "Don't Worry, Be Happy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/121ed33882c127248831b9aacfe5220b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 876476,
+     "artist": "Lalo Schifrin",
+     "title": "Mission: Impossible Theme",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f69cfd668d9df27c2fdadf720a2b1a6a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 75672738,
+     "artist": "Monty Norman",
+     "title": "James Bond Theme",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ed587cf7bc58405f5376399e6a5ccedc/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 62882810,
+     "artist": "Ray Charles",
+     "title": "Hit the Road Jack",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e1d8894c83313a0fd5dfab266a37168b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4091937401,
+     "artist": "Queen",
+     "title": "Bohemian Rhapsody",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 701326562,
+     "artist": "Pharrell Williams",
+     "title": "Happy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a1939a9a40dc97ed404cc4597c6a32bc/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  },
+  {
+   "id": "soiree",
+   "name": {
+    "fr": "Spécial soirée",
+    "en": "Party anthems"
+   },
+   "tracks": [
+    {
+     "id": 975366,
+     "artist": "Gloria Gaynor",
+     "title": "I Will Survive",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9087e3caed31dabf7d60cb07bb18354c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 884025,
+     "artist": "ABBA",
+     "title": "Dancing Queen",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 364962,
+     "artist": "Boney M.",
+     "title": "Rasputin",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1c8adc5ca978db9e7a07e61de2becd3f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 487484142,
+     "artist": "Earth, Wind & Fire",
+     "title": "September",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/18f41ecd3781fb96bffa2b0b49955db5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3809086042,
+     "artist": "Village People",
+     "title": "YMCA",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/8752281bbdf1731cd7e1f4c90c4f96f5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 95873824,
+     "artist": "Kool & The Gang",
+     "title": "Celebration",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9953aecd3b6bad65f5b0acf711316fdd/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4092329741,
+     "artist": "Queen",
+     "title": "Don't Stop Me Now",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 555755,
+     "artist": "The Weather Girls",
+     "title": "It's Raining Men",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9fe1f7455be7fa598bf2777ad15f08d8/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 577487252,
+     "artist": "Bon Jovi",
+     "title": "It's My Life",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 625643,
+     "artist": "Journey",
+     "title": "Don't Stop Believin'",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1584589772,
+     "artist": "House of Pain",
+     "title": "Jump Around",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1ce36b34e34715e1b513f89651b868a5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 476739462,
+     "artist": "Las Ketchup",
+     "title": "The Ketchup Song (Aserejé)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/be45674dc35c8f974a934dc3779c7b59/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 6907156,
+     "artist": "Gala",
+     "title": "Freed from Desire",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/479a6495cefe8a34acc064788f715337/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 11390027,
+     "artist": "Darude",
+     "title": "Sandstorm",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4813de733c6fb05c90187ab5cf3e13c7/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2168791217,
+     "artist": "Scooter",
+     "title": "How Much Is the Fish?",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b59f0ab1628e28db545386acf53a6ff5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1802291377,
+     "artist": "Alice Deejay/Alice DJ",
+     "title": "Better Off Alone",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/758b1915fa74ad3cc01fc60362086e49/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 70179720,
+     "artist": "Modjo",
+     "title": "Lady (Hear Me Tonight)",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4684369d99d863c5f2c50b881463f1d0/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 695110942,
+     "artist": "Stardust",
+     "title": "Music Sounds Better with You",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ee56e4b369c91ad8d2c9f7b419d5f600/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3135553,
+     "artist": "Daft Punk",
+     "title": "One More Time",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2633773772,
+     "artist": "Bob Sinclar",
+     "title": "World, Hold On",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/99d4bfbbcc2b5fe8b29d79f490a39cdb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 62847142,
+     "artist": "David Guetta",
+     "title": "Titanium",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/52330286cb5008805253fd77c7111d3f/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 61142285,
+     "artist": "Calvin Harris",
+     "title": "Feel So Close",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3cd154b7ee332e7fb0dc3e8bd4085f6b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 60842359,
+     "artist": "Swedish House Mafia",
+     "title": "Don't You Worry Child",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a6e59fada64940a751de6eaa01229e8b/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 14383880,
+     "artist": "Avicii",
+     "title": "Levels",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/30bc3d8c348ddddb00c44f28d3120ac5/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 953606,
+     "artist": "Mika",
+     "title": "Relax, Take It Easy",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7d3289fd4f54de200b437a804163a6fb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 10308117,
+     "artist": "Pitbull",
+     "title": "Give Me Everything",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/93806e3105596219e5c241af4b7e1955/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 717358,
+     "artist": "Flo Rida",
+     "title": "Low",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/349a8664caf2437f1bc5f46880d43f5e/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 13783449,
+     "artist": "Usher",
+     "title": "Yeah!",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b89c20012cccb051c8a4e04d98386f95/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 66644816,
+     "artist": "Patrick Sébastien",
+     "title": "Les sardines",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9393aec44a3c3f9ea20d2a227ffce607/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 77698470,
+     "artist": "Magic System",
+     "title": "Magic in the Air",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9a71de78221c8c2d4225865ede8b49eb/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3528163,
+     "artist": "Larusso",
+     "title": "Tu m'oublieras",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1304b43db2412a723e3bb883a00fa084/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 3155637511,
+     "artist": "Les Forbans",
+     "title": "Chante",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1bff20b2b5d707b476eaa63a1ea5b863/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4159220,
+     "artist": "Collectif Métissé",
+     "title": "Laisse-toi aller bébé",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/75e4c9044a19e97e3d7561615e761e0d/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4393708141,
+     "artist": "Desireless",
+     "title": "Voyage, voyage",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/3ca8935058516a47cc0f6d10680704c6/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 91215634,
+     "artist": "Licence IV",
+     "title": "Viens boire un p'tit coup à la maison",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ef67bc7697e204139cb259a34f83a78c/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 882920,
+     "artist": "Michel Sardou",
+     "title": "Les lacs du Connemara",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e53e5f3d98300714b72dbe6903292035/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 4108057,
+     "artist": "Images",
+     "title": "Les démons de minuit",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7db9815f0197eab20328b8ff4c98a8ad/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1142341,
+     "artist": "Gilbert Montagné",
+     "title": "Les sunlights des tropiques",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5d0ca9d8735b172ee9aba1b4b3ffa7cd/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 2838140,
+     "artist": "Partenaire Particulier",
+     "title": "Partenaire particulier",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/090ffaf196fdc94fc3dbee3dfb866704/250x250-000000-80-0-0.jpg"
+    },
+    {
+     "id": 1132150,
+     "artist": "Indochine",
+     "title": "L'aventurier",
+     "cover": "https://cdn-images.dzcdn.net/images/cover/184c410ed1a734d985ae85211f7ab313/250x250-000000-80-0-0.jpg"
+    }
+   ]
+  }
+ ]
+}

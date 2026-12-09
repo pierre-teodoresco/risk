@@ -52,6 +52,13 @@ Ces consignes s’appliquent à tout le dépôt. Le projet s’appelle **Mappa**
 - L’historique se rejoue côté client depuis la notation enregistrée par le serveur ; le serveur reste juge des coups. Aux dames, une rafle se choisit par sa case d’arrivée.
 - Textes partagés et erreurs dans `games/duel/i18n.ts`. Tests : `tests/duel.test.ts` (perft, notation, fins de partie, pendule, dames), et un passage par jeu dans `npm run test:integration`.
 
+## Blind test
+
+- `games/blindtest/engine.ts` porte les règles et `publicGame` ; `rules.ts` les constantes partagées avec le navigateur, qui ne charge jamais `library.json` (les playlists arrivent dans l'état du salon). `match.ts` juge les réponses : la réponse entière ou un côté d'un séparateur (« - », « / », « par »), jamais un mot pris dans une phrase plus longue ; garder `tests/blindtest.test.ts` à jour quand la tolérance change.
+- Un titre se déroule en `listening` (compte à rebours jusqu'à `startAt`, puis `deadline`) puis `reveal` ; `maintenance` avance aux échéances. Une pause relance le titre en cours depuis le début.
+- La chanson en cours reste secrète jusqu'au dévoilement : la vue ne contient ni identifiant Deezer, ni titre, ni pochette. `module.ts` ajoute `audio`, un jeton scellé par `audio.ts` (serveur seulement) ; `/api/blindtest/audio` l'ouvre et redirige vers un extrait Deezer frais. Les essais (`lastGuess`) ne sont visibles que de leur auteur et un essai sans trouvaille ne notifie pas les autres clients.
+- Bibliothèque : modifier `sources.json` puis lancer `npm run blindtest:library`, qui réécrit `library.json` et liste les titres introuvables. Tests : `tests/blindtest.test.ts` et un passage dans `npm run test:integration`.
+
 ## Jeu oublié (temps réel)
 
 - « Le jeu de mon enfance que je n'arrive pas à retrouver et qui n'existe plus que dans ma tête », identifiant `jeu-oublie` : stratégie en temps réel, 2 à 4 joueurs, damier isométrique. Lire [docs/jeu-oublie.md](docs/jeu-oublie.md) avant d'y toucher.

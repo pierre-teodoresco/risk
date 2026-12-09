@@ -240,11 +240,25 @@ function JeuOublieArt() {
     <text x="200" y="60" fontSize="46" fontWeight="900" textAnchor="middle" fill="#ffd600" stroke="#2b2118" strokeWidth="3" paintOrder="stroke" fontFamily="'Comic Sans MS', 'Comic Neue', cursive">?</text>
   </Scene>;
 }
+function BlindtestArt() {
+  return <Scene>
+    <g transform={CAMERA}>
+      <circle r="78" fill="#2a2730" stroke={EDGE} strokeWidth="3" />
+      {[66, 56, 46].map((r) => <circle key={r} r={r} fill="none" stroke="#4a4552" strokeWidth="1.5" />)}
+      <circle r="28" fill="#e2566d" /><circle r="4" fill={CREAM} />
+      <path d="M96 -64L104 -56L34 24" fill="none" stroke={CREAM} strokeWidth="5" strokeLinecap="round" />
+      <circle cx="98" cy="-62" r="9" fill={CREAM} stroke={EDGE} strokeWidth="2" />
+    </g>
+    {[[300, 52, 1], [96, 70, .8], [326, 118, .7]].map(([x, y, k]) => <g key={x} transform={`translate(${x} ${y}) scale(${k})`} fill="#e2566d" stroke="#2b2118" strokeWidth="2.5">
+      <path d="M8 -30V8" fill="none" /><path d="M8 -30L28 -36V0" fill="none" /><ellipse cx="0" cy="8" rx="9" ry="7" /><ellipse cx="20" cy="2" rx="9" ry="7" />
+    </g>)}
+  </Scene>;
+}
 function DiceArt() {
   return <Scene><Slab width={90} height={90}><circle r="9" fill={EDGE} /></Slab></Scene>;
 }
 const ARTS: Record<string, () => ReactNode> = {
   blackjack: BlackjackArt, poker: PokerArt, mappa: MappaArt, pioche: PiocheArt, "grand-tour": GrandTourArt,
-  echecs: EchecsArt, dames: DamesArt, "loup-garou": LoupGarouArt, "jeu-oublie": JeuOublieArt,
+  echecs: EchecsArt, dames: DamesArt, "loup-garou": LoupGarouArt, "jeu-oublie": JeuOublieArt, blindtest: BlindtestArt,
 };
 export const boxArt = (id: string) => (ARTS[id] ?? DiceArt)();
