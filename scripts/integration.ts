@@ -405,7 +405,7 @@ for (const [game, opening, illegal] of [
   const start = await req(path, create.token, { type: "start" });
   assert.equal(start.status, 200, JSON.stringify(start));
   let g = start.game;
-  assert.equal(g.step, "listening"); assert.equal(g.rounds, 10); assert.ok(typeof g.audio === "string");
+  assert.equal(g.step, "listening"); assert.equal(g.rounds, 10); assert.ok(typeof g.audio === "string"); assert.equal(g.next, null);
   assert.ok(!("queue" in g) && !JSON.stringify(g).includes("tokenHash"));
   // Hints turned on: no letters yet, the first ones come at 30 % of the 15 seconds.
   assert.equal(g.options.hints, true);
@@ -425,6 +425,8 @@ for (const [game, opening, illegal] of [
   const skip = await req(path, create.token, { type: "skip" });
   assert.equal(skip.status, 200, JSON.stringify(skip)); assert.equal(skip.game.step, "reveal");
   assert.ok(skip.game.revealed.track.title && skip.game.revealed.track.cover);
+  // The next clip is announced during the reveal, so that browsers can load it in advance.
+  assert.ok(typeof skip.game.next === "string" && skip.game.next !== g.audio); assert.equal(skip.game.audio, g.audio);
   const resign = await req(path, late.token, { type: "resign" });
   assert.equal(resign.status, 200, JSON.stringify(resign));
   const finish = await req(path, create.token, { type: "finish" });

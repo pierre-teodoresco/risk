@@ -14,7 +14,7 @@ import { errorText, blindtestTexts } from "../i18n";
 import { Home, Lobby } from "./Screens";
 const Stage = dynamic(() => import("./Stage"));
 const Rules = dynamic(() => import("./Rules"));
-export type BlindtestGame = PublicGame & { audio: string | null };
+export type BlindtestGame = PublicGame & { audio: string | null; next?: string | null };
 
 export default function Blindtest() {
   const [lang, setLang] = useState<Lang>("fr"), [cues, setCues] = useState(false), [rules, setRules] = useState(false), [copied, setCopied] = useState(false),

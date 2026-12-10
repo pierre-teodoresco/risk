@@ -28,28 +28,47 @@ function useServerClock(serverTime: number, revision: number, running: boolean) 
 }
 
 /** Plays the round's clip in step with the server: preloaded during the countdown, seeked if this browser is late. */
+const clipSrc = (token: string) => `/api/blindtest/audio?t=${encodeURIComponent(token)}`;
+/**
+ * Plays the current clip in time with the server. During the reveal a second element loads the next clip
+ * (`game.next`), and takes over when that song starts, so the short countdown does not eat its beginning.
+ */
 function useClip(game: BlindtestGame, now: () => number, volume: number) {
   const audio = useRef<HTMLAudioElement | null>(null);
+  const spare = useRef<HTMLAudioElement | null>(null);
   const [blocked, setBlocked] = useState(false), [failed, setFailed] = useState(false);
   const token = game.phase === "playing" ? game.audio : null;
+  const next = game.phase === "playing" ? game.next ?? null : null;
   const startAt = game.startAt, paused = game.paused;
   useEffect(() => {
-    const el = new Audio();
-    el.preload = "auto";
-    audio.current = el;
-    const fail = () => setFailed(true);
-    el.addEventListener("error", fail);
-    return () => { el.pause(); el.removeEventListener("error", fail); el.removeAttribute("src"); el.load(); audio.current = null; };
+    const fail = (e: Event) => { if (e.target === audio.current) setFailed(true); };
+    const make = () => { const el = new Audio(); el.preload = "auto"; el.addEventListener("error", fail); return el; };
+    audio.current = make(); spare.current = make();
+    return () => {
+      for (const el of [audio.current, spare.current]) { if (!el) continue; el.pause(); el.removeEventListener("error", fail); el.removeAttribute("src"); el.load(); }
+      audio.current = null; spare.current = null;
+    };
   }, []);
-  useEffect(() => { if (audio.current) audio.current.volume = volume; }, [volume]);
+  useEffect(() => { for (const el of [audio.current, spare.current]) if (el) el.volume = volume; }, [volume]);
   useEffect(() => {
     const el = audio.current;
     if (!el) return;
     setFailed(false);
     if (!token) { el.pause(); return; }
-    const src = `/api/blindtest/audio?t=${encodeURIComponent(token)}`;
-    if (!el.src.endsWith(src)) { el.pause(); el.src = src; el.load(); }
+    const src = clipSrc(token);
+    if (el.src.endsWith(src)) return;
+    el.pause();
+    // The next song was loaded during the reveal: swap the two elements.
+    const other = spare.current;
+    if (other && other.src.endsWith(src)) { audio.current = other; spare.current = el; el.removeAttribute("src"); el.load(); return; }
+    el.src = src; el.load();
   }, [token]);
+  useEffect(() => {
+    const el = spare.current;
+    if (!el || !next) return;
+    const src = clipSrc(next);
+    if (!el.src.endsWith(src)) { el.src = src; el.load(); }
+  }, [next]);
   useEffect(() => {
     const el = audio.current;
     if (!el || !token || startAt === null) return;
