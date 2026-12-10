@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from "react";
 import { ArrowRight, Check, Crown, ExternalLink, Lightbulb, SkipForward, Volume1, Volume2, VolumeX, Zap } from "lucide-react";
 import EmblemBadge from "@/components/EmblemBadge";
 import type { Action } from "@/platform/contract";
@@ -158,6 +158,7 @@ export default function Stage(props: Props) {
   const [volume, setVolume] = useState(0.8), [text, setText] = useState("");
   useEffect(() => { try { const v = Number(localStorage.getItem(VOLUME_KEY)); if (localStorage.getItem(VOLUME_KEY) !== null && v >= 0 && v <= 1) setVolume(v); } catch {} }, []);
   const clip = useClip(game, clock, volume);
+  const lastVolume = useRef(0.8);
   const input = useRef<HTMLInputElement>(null);
   const me = game.players.find((p) => p.id === game.me);
   const previous = useRef<BlindtestGame | null>(null);
@@ -215,7 +216,7 @@ export default function Stage(props: Props) {
     if (await act({ type: "guess", text: guess })) setText("");
     input.current?.focus();
   }
-  function changeVolume(v: number) { setVolume(v); try { localStorage.setItem(VOLUME_KEY, String(v)); } catch {} }
+  function changeVolume(v: number) { if (volume > 0) lastVolume.current = volume; setVolume(v); try { localStorage.setItem(VOLUME_KEY, String(v)); } catch {} }
   const host = game.host === game.me;
   const VolumeIcon = volume === 0 ? VolumeX : volume < 0.5 ? Volume1 : Volume2;
   const slots: Part[] = single ? ["artist"] : ["title", "artist"];
@@ -223,8 +224,9 @@ export default function Stage(props: Props) {
   return <main className={"bt-stage" + (reveal ? " is-reveal" : "")}>
     <div className="bt-play">
       <div className="bt-meta"><RoundDots game={game} tx={tx} />
-        <label className="bt-volume"><VolumeIcon size={16} aria-hidden="true" /><span className="sr-only">{tx.volume}</span>
-          <input type="range" min={0} max={1} step={0.05} value={volume} aria-label={tx.volume} onChange={(e) => changeVolume(Number(e.target.value))} /></label>
+        <div className="bt-volume" style={{ "--fill": `${Math.round(volume * 100)}%` } as CSSProperties}>
+          <button type="button" aria-label={volume === 0 ? tx.unmute : tx.mute} title={volume === 0 ? tx.unmute : tx.mute} onClick={() => changeVolume(volume === 0 ? lastVolume.current || 0.8 : 0)}><VolumeIcon size={17} /></button>
+          <input type="range" min={0} max={1} step={0.05} value={volume} aria-label={tx.volume} onChange={(e) => changeVolume(Number(e.target.value))} /></div>
         {host && <button className="ui-button" disabled={busy || game.paused} onClick={() => void act({ type: "skip" })}><SkipForward size={16} />{reveal ? tx.next : tx.skip}</button>}</div>
 
       <section className="bt-deck" aria-live="polite">

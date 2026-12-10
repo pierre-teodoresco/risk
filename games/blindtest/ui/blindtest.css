@@ -67,7 +67,13 @@
 .bt-meta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--app-muted)}.bt-meta>.ui-button{margin-left:auto}
 .bt-rounds{display:flex;align-items:center;gap:12px}.bt-rounds>span:first-child{font-variant-numeric:tabular-nums}.bt-rounds b{color:var(--app-text);font-size:20px}
 .bt-round-dots{display:flex;gap:4px;flex-wrap:wrap}.bt-round-dots i{width:14px;height:6px;border-radius:3px;background:var(--app-inset);box-shadow:inset 0 0 0 1px var(--app-line)}.bt-round-dots i.is-done{background:color-mix(in srgb,var(--bt-pink) 55%,var(--app-inset));box-shadow:none}.bt-round-dots i.is-now{background:var(--bt-pink);width:24px;box-shadow:none}
-.bt-volume{display:inline-flex;align-items:center;gap:8px;color:var(--app-muted)}.bt-volume input{width:100px;accent-color:var(--bt-pink)}
+.bt-volume{--fill:80%;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px 0 4px;border-radius:18px;background:var(--app-panel);border:1px solid var(--app-line);color:var(--app-muted)}
+.bt-volume button{display:grid;place-items:center;width:28px;height:28px;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}.bt-volume button:hover{background:var(--app-hover);color:var(--app-text)}
+.bt-volume input{-webkit-appearance:none;appearance:none;width:96px;height:4px;margin:0;border-radius:2px;cursor:pointer;background:linear-gradient(90deg,var(--bt-pink) var(--fill),var(--app-raised) var(--fill));outline-offset:6px}
+.bt-volume input::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:#fff;border:0;box-shadow:0 0 0 2px var(--bt-pink),0 2px 4px #0004;transition:transform .15s}
+.bt-volume input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:0;box-shadow:0 0 0 2px var(--bt-pink),0 2px 4px #0004}
+.bt-volume input::-moz-range-track{height:4px;border-radius:2px;background:transparent}
+.bt-volume:hover input::-webkit-slider-thumb{transform:scale(1.15)}
 
 .bt-deck{display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:center;padding:28px 32px;border-radius:30px;border:1px solid var(--app-line);
   background:radial-gradient(circle at 18% 50%,var(--bt-pink-soft),transparent 45%),var(--app-panel);box-shadow:var(--app-shadow);min-height:330px}

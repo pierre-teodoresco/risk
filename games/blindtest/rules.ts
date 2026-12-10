@@ -3,7 +3,7 @@ export const MIN_PLAYERS = 1, MAX_PLAYERS = 8;
 export const ROUND_COUNTS = [10, 15, 20] as const;
 export const DURATIONS = [15, 20, 30] as const;
 /** Time for every browser to load the preview before it starts, then the answer stays on screen. */
-export const COUNTDOWN_MS = 4000, REVEAL_MS = 8000;
+export const COUNTDOWN_MS = 2000, REVEAL_MS = 8000;
 export const MIX = "mix";
 export const OFFLINE_MS = 60000;
 /** Points for a part found at once, down to the floor at the very end; the first to find it earns a bonus. */
