@@ -5,9 +5,9 @@ import type { Action } from "../../platform/contract";
 import { fail } from "../../platform/errors";
 import { shuffle } from "../../platform/cards";
 import library from "./library.json";
-import { judgeSong, display } from "./match";
+import { judgeSong, display, mask, type Verdict } from "./match";
 
-import { MIN_PLAYERS, MAX_PLAYERS, ROUND_COUNTS, DURATIONS, COUNTDOWN_MS, REVEAL_MS, MIX, MAX_POINTS, MIN_POINTS, FIRST_BONUS, OFFLINE_MS } from "./rules";
+import { MIN_PLAYERS, MAX_PLAYERS, ROUND_COUNTS, DURATIONS, COUNTDOWN_MS, REVEAL_MS, MIX, MAX_POINTS, MIN_POINTS, FIRST_BONUS, OFFLINE_MS, HINT_STEPS } from "./rules";
 export * from "./rules";
 const GUESS_GAP_MS = 250;
 const MAX_GUESS = 120;
@@ -25,13 +25,16 @@ export const playlistInfo = () => [
   ...PLAYLISTS.map((p) => ({ id: p.id, name: p.name, count: p.tracks.length })),
 ];
 
-export type Options = { playlist: string; rounds: number; duration: number };
+/** `hints`: letters of the answers show little by little. Rooms saved without the key play without. */
+export type Options = { playlist: string; rounds: number; duration: number; hints?: boolean };
 export type Part = "artist" | "title";
 /** What a player found this round: milliseconds after the start, and the points earned. */
 export type Found = { artist: number | null; title: number | null; points: number; first: Part[] };
 export type Player = {
   id: string; name: string; emblem: number; tokenHash: string; joined: number; lastSeen: number;
-  score: number; found: Found; lastGuess: { text: string; verdict: Part[] | "already" | "close" | "miss"; at: number } | null;
+  score: number; found: Found;
+  /** The last try: what it found, or how near it was; `near` names a part still to find that the guess came close to. */
+  lastGuess: { text: string; verdict: Part[] | "already" | "close" | "partial" | "miss"; near: Part | null; at: number } | null;
   /** Totals for the end screen. */
   stats: { parts: number; time: number; firsts: number };
   resigned: boolean; left: boolean;
@@ -67,7 +70,7 @@ function newPlayer(input: Record<string, unknown>, hash: string, now: number): P
 export function createGame(code: string, input: Record<string, unknown>, hash: string, now: number): Game {
   const p = newPlayer(input, hash, now);
   return { game: "blindtest", code, channel: uid(), revision: 0, created: now, updated: now, host: p.id, players: [p],
-    phase: "lobby", step: "listening", options: { playlist: MIX, rounds: 15, duration: 30 }, queue: [], started: 0,
+    phase: "lobby", step: "listening", options: { playlist: MIX, rounds: 15, duration: 30, hints: true }, queue: [], started: 0,
     round: 0, startAt: null, deadline: null, paused: false, pauseReason: null, pausedRemaining: null, pausedStart: null,
     history: [], events: [] };
 }
@@ -168,9 +171,12 @@ function guess(g: Game, p: Player, text: unknown, now: number) {
     gained.push(part);
     if (!(track.single && part === "title")) log(g, part, p.name, String(elapsed));
   }
-  const close = (["artist", "title"] as const).some((part) => p.found[part] === null && verdicts[part] === "close");
-  const already = (["artist", "title"] as const).some((part) => p.found[part] !== null && !gained.includes(part) && verdicts[part] === "exact");
-  p.lastGuess = { text: text.trim(), verdict: gained.length ? gained : already ? "already" : close ? "close" : "miss", at: now };
+  const parts: Part[] = track.single ? ["artist"] : ["artist", "title"];
+  const nearly = (kind: Verdict) => parts.find((part) => p.found[part] === null && verdicts[part] === kind) ?? null;
+  const near = nearly("close") ?? nearly("partial");
+  const already = parts.some((part) => p.found[part] !== null && !gained.includes(part) && verdicts[part] === "exact");
+  p.lastGuess = { text: text.trim(), near, at: now,
+    verdict: gained.length ? gained : already ? "already" : near ? verdicts[near] as "close" | "partial" : "miss" };
   if (gained.length && everyoneDone(g)) reveal(g, now);
 }
 
@@ -186,6 +192,7 @@ export function applyAction(input: Game, actor: string, action: Action, random: 
     if (action.playlist !== undefined) g.options.playlist = [MIX, ...PLAYLISTS.map((x) => x.id)].find((id) => id === action.playlist) ?? fail("invalidAction");
     if (action.rounds !== undefined) g.options.rounds = ROUND_COUNTS.find((n) => n === action.rounds) ?? fail("invalidAmount");
     if (action.duration !== undefined) g.options.duration = DURATIONS.find((n) => n === action.duration) ?? fail("invalidAmount");
+    if (action.hints !== undefined) { if (typeof action.hints !== "boolean") fail("invalidAction"); g.options.hints = action.hints; }
     return g;
   }
   if (action.type === "profile") {
@@ -245,8 +252,30 @@ export function applyAction(input: Game, actor: string, action: Action, random: 
   fail("invalidAction");
 }
 
+/** How many hint steps have passed in the current song. */
+export function hintLevel(g: Game, now: number) {
+  if (!g.options.hints || g.phase !== "playing" || g.step !== "listening" || g.paused || g.startAt === null) return 0;
+  const elapsed = (now - g.startAt) / (g.options.duration * 1000);
+  return HINT_STEPS.filter((s) => elapsed >= s).length;
+}
+/**
+ * The answer slots of `p` for the current song: the full answer once found, else its letters as far as
+ * the hints go (null before the first hint). `next` is when more letters show.
+ */
+function clues(g: Game, p: Player | undefined, now: number) {
+  const track = g.phase === "playing" && g.step === "listening" ? g.queue[g.round] : undefined;
+  if (!track || !p) return { artist: null, title: null, next: null };
+  const level = hintLevel(g, now);
+  const slot = (part: Part, answer: string, salt: number) =>
+    p.found[part] !== null ? display(answer) : level ? mask(answer, level, track.id + salt) : null;
+  const done = p.found.artist !== null && (track.single || p.found.title !== null);
+  const step = HINT_STEPS[level];
+  return { artist: slot("artist", track.artist, 0), title: track.single ? null : slot("title", track.title, 7919),
+    next: g.options.hints && !done && !g.paused && step !== undefined && g.startAt !== null ? g.startAt + step * g.options.duration * 1000 : null };
+}
+
 /** What `actor` may see: the song stays secret until the reveal, and nobody sees another player's guesses. */
-export function publicGame(g: Game, actor: string) {
+export function publicGame(g: Game, actor: string, now = Date.now()) {
   const current = g.phase === "playing" ? g.queue[g.round] : undefined;
   return { game: g.game, code: g.code, channel: g.channel, revision: g.revision, host: g.host, phase: g.phase, step: g.step,
     options: g.options, round: g.round, rounds: g.queue.length, startAt: g.startAt, deadline: g.deadline,
@@ -254,7 +283,7 @@ export function publicGame(g: Game, actor: string) {
     label: current?.label ?? null, single: !!current?.single,
     revealed: g.step === "reveal" || g.phase === "finished" ? g.history.at(-1) ?? null : null,
     history: g.phase === "finished" ? g.history : [],
-    events: g.events, me: actor, serverTime: Date.now(),
+    events: g.events, me: actor, serverTime: now, clues: clues(g, g.players.find((p) => p.id === actor), now),
     // The lobby lists the playlists; the client never loads the library itself.
     playlists: g.phase === "lobby" ? playlistInfo() : [],
     players: g.players.map((p) => ({ id: p.id, name: p.name, emblem: p.emblem, score: p.score, resigned: p.resigned, left: p.left,

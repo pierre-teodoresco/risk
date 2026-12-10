@@ -49,7 +49,8 @@ export function variants(answer: string) {
   return [...out];
 }
 
-export type Verdict = "exact" | "close" | "miss";
+/** `close`: a typo too many; `partial`: a piece of a longer answer ("wake me up" for "Wake Me Up Before You Go-Go"). */
+export type Verdict = "exact" | "close" | "partial" | "miss";
 /** Separators between an artist and a title in one guess: "Daft Punk - One More Time", "One More Time par Daft Punk". */
 const SEPARATORS = /\s[-–—:|\/]\s|\s[-–—]|[-–—]\s|\s(?:par|by)\s|,|\//;
 
@@ -63,13 +64,24 @@ function closeness(pieces: string[], answer: string) {
     }
   return best;
 }
+/** Whether `piece` is a run of whole words inside a longer `target`, worth a hint: two words, or one of five letters or more. */
+function inside(piece: string, target: string) {
+  const words = target.split(" "), size = piece.split(" ").length;
+  if (size >= words.length || (size < 2 && piece.length < 5)) return false;
+  for (let i = 0; i + size <= words.length; i++) {
+    const run = words.slice(i, i + size).join(" ");
+    if (distance(piece, run) <= tolerance(run.length)) return true;
+  }
+  return false;
+}
+const partOf = (pieces: string[], answer: string) => variants(answer).some((target) => pieces.some((piece) => inside(piece, target)));
 const pieces = (guess: string) =>
   [guess, ...guess.split(SEPARATORS)].flatMap((p) => [normalize(p, true, true), normalize(p, true)]).filter(Boolean);
 
 /** Whether `guess` names `answer`: the whole guess, or one side of a separator, within a few typos. */
 export function judge(guess: string, answer: string): Verdict {
-  const score = closeness(pieces(guess), answer);
-  return score === 0 ? "exact" : score <= 0.35 ? "close" : "miss";
+  const all = pieces(guess), score = closeness(all, answer);
+  return score === 0 ? "exact" : score <= 0.35 ? "close" : partOf(all, answer) ? "partial" : "miss";
 }
 
 /** Both parts of a song in one guess, separated or not: "daft punk one more time". */
@@ -86,3 +98,18 @@ export function judgeSong(guess: string, artist: string, title: string): { artis
 
 /** The answer as shown on screen: its first spelling. */
 export const display = (answer: string) => answer.split("/")[0].trim();
+
+/**
+ * The answer with its letters hidden as "_" (spaces and punctuation stay): level 1 shows the shape,
+ * level 2 the first letter of each word, level 3 about a third of the other letters too, always the same for a song.
+ */
+export function mask(answer: string, level: number, seed: number) {
+  const chars = [...display(answer)];
+  let start = true, n = 0;
+  return chars.map((c) => {
+    if (!/[\p{L}\p{N}]/u.test(c)) { start = true; return c; }
+    const first = start; start = false; n++;
+    const shown = (level >= 2 && first) || (level >= 3 && (Math.imul(seed ^ (n * 0x9e3779b1), 0x85ebca6b) >>> 29) < 3);
+    return shown ? c : "_";
+  }).join("");
+}

@@ -233,5 +233,11 @@ export function useRoom<T extends SyncedState>(game: string, path: string) {
     }
   };
 
-  return { state, preview, room, setRoom, busy, loading, lost, error, setError, recent, hasSession, enter, act, home };
+  /** Reads the room again without acting, for a view that changes with time (a hint showing up). */
+  const refresh = useCallback(() => {
+    const current = stateRef.current;
+    if (current) void sync(current.code);
+  }, [sync]);
+
+  return { state, preview, room, setRoom, busy, loading, lost, error, setError, recent, hasSession, enter, act, home, refresh };
 }

@@ -406,6 +406,9 @@ for (const [game, opening, illegal] of [
   let g = start.game;
   assert.equal(g.step, "listening"); assert.equal(g.rounds, 10); assert.ok(typeof g.audio === "string");
   assert.ok(!("queue" in g) && !JSON.stringify(g).includes("tokenHash"));
+  // Hints are on by default: no letters yet, the first ones come at 30 % of the 15 seconds.
+  assert.equal(g.options.hints, true);
+  assert.equal(g.clues.artist, null); assert.equal(g.clues.title, null); assert.equal(g.clues.next, g.startAt + 4500);
   // Latecomers join a game in progress.
   const late = await req(path, undefined, { type: "join", name: "QA Blind Late", emblem: 0 });
   assert.equal(late.status, 200, JSON.stringify(late)); assert.equal(late.game.audio, g.audio);

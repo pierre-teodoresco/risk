@@ -4,7 +4,8 @@ import {
   applyAction, createGame, joinGame, publicGame, pickSongs, pointsFor, PLAYLISTS, MIX,
   COUNTDOWN_MS, REVEAL_MS, MAX_POINTS, MIN_POINTS, FIRST_BONUS, type Game,
 } from "../games/blindtest/engine";
-import { judge, judgeSong, normalize } from "../games/blindtest/match";
+import { judge, judgeSong, normalize, mask } from "../games/blindtest/match";
+import { HINT_STEPS } from "../games/blindtest/rules";
 
 const at = 1_000_000;
 function rng(seed = 7) { return () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }; }
@@ -57,6 +58,65 @@ test("answers forgive case, accents, articles, brackets and small typos", () => 
   assert.equal(judge("toi + moi", "Toi + Moi"), "exact");
   assert.equal(judge("...baby one more time", "...Baby One More Time"), "exact");
   assert.equal(normalize("Michael Jackson feat. Someone"), "michael jackson");
+  // A piece of a longer answer is "partial": whole words, two of them or one long one.
+  assert.equal(judge("wake me up", "Wake Me Up Before You Go-Go"), "partial");
+  assert.equal(judge("bohemian", "Bohemian Rhapsody"), "partial");
+  assert.equal(judge("michael", "Michael Jackson"), "partial");
+  assert.equal(judge("love", "Love Story"), "miss");
+  assert.equal(judge("the", "The Time of My Life"), "miss");
+  assert.equal(judge("crazy in love", "Crazy"), "miss");
+});
+
+test("hint masks keep the shape, then the first letters, then more, always the same", () => {
+  assert.equal(mask("Wake Me Up", 1, 5), "____ __ __");
+  assert.equal(mask("Wake Me Up", 2, 5), "W___ M_ U_");
+  assert.equal(mask("Go-Go!", 2, 5), "G_-G_!");
+  const third = mask("Wake Me Up Before You Go-Go", 3, 42);
+  assert.equal(third, mask("Wake Me Up Before You Go-Go", 3, 42));
+  assert.ok(third.split("").filter((c) => c !== "_").length > mask("Wake Me Up Before You Go-Go", 2, 42).split("").filter((c) => c !== "_").length);
+  assert.equal(mask("Gims/Maître Gims", 2, 1), "G___");
+});
+
+test("a near guess says which part is near; the other part is still to find", () => {
+  let g = start(1);
+  const [a] = g.players.map((p) => p.id);
+  const track = song(g), t0 = g.startAt!;
+  g = act(g, a, "guess", t0 + 1000, { text: first(track.title) });
+  assert.deepEqual(g.players[0].lastGuess?.verdict, ["title"]);
+  assert.equal(g.step, "listening");
+  g = act(g, a, "guess", t0 + 2000, { text: first(track.artist) });
+  assert.deepEqual(g.players[0].lastGuess?.verdict, ["artist"]);
+  assert.equal(g.step, "reveal");
+  // On a known song: "wake me up" is near the title.
+  g = start(1);
+  g.queue[0] = { id: 1, artist: "Wham!", title: "Wake Me Up Before You Go-Go", cover: "https://x" };
+  g = act(g, g.players[0].id, "guess", g.startAt! + 500, { text: "wake me up" });
+  assert.equal(g.players[0].lastGuess?.verdict, "partial");
+  assert.equal(g.players[0].lastGuess?.near, "title");
+  g = act(g, g.players[0].id, "guess", g.startAt! + 1500, { text: "wham - wake me" });
+  assert.deepEqual(g.players[0].lastGuess?.verdict, ["artist"]);
+  assert.equal(g.players[0].lastGuess?.near, "title");
+});
+
+test("hints show letters as time passes, only when the option is on", () => {
+  let g = start(2);
+  const [a, b] = g.players.map((p) => p.id);
+  g.queue[0] = { id: 1, artist: "Wham!", title: "Wake Me Up Before You Go-Go", cover: "https://x" };
+  const t0 = g.startAt!, span = g.options.duration * 1000;
+  assert.deepEqual(publicGame(g, a, t0 + 100).clues, { artist: null, title: null, next: t0 + HINT_STEPS[0] * span });
+  assert.equal(publicGame(g, a, t0 + HINT_STEPS[0] * span).clues.title, "____ __ __ ______ ___ __-__");
+  assert.equal(publicGame(g, a, t0 + HINT_STEPS[1] * span).clues.artist, "W___!");
+  assert.equal(publicGame(g, a, t0 + HINT_STEPS[2] * span).clues.next, null);
+  // A found part shows in full to its finder only.
+  g = act(g, a, "guess", t0 + 1000, { text: "wham" });
+  assert.equal(publicGame(g, a, t0 + 1100).clues.artist, "Wham!");
+  assert.equal(publicGame(g, b, t0 + 1100).clues.artist, null);
+  // Off: no letters, ever.
+  let off = start(1, { hints: false });
+  assert.equal(off.options.hints, false);
+  assert.deepEqual(publicGame(off, off.players[0].id, off.deadline! - 1).clues, { artist: null, title: null, next: null });
+  off = act(off, off.players[0].id, "heartbeat", off.deadline! + 1);
+  assert.equal(publicGame(off, off.players[0].id).clues.artist, null);
 });
 
 test("the library is complete and every playlist can fill the longest game", () => {
@@ -133,7 +193,7 @@ test("points shrink with time, from the maximum to the floor", () => {
 test("the song stays secret until the reveal and guesses stay private", () => {
   let g = start(2);
   const [a, b] = g.players.map((p) => p.id);
-  const view = JSON.stringify(publicGame(g, a));
+  const view = JSON.stringify(publicGame(g, a, g.startAt! + 100));
   const track = song(g);
   assert.ok(!view.includes(String(track.id)));
   assert.ok(!view.includes(first(track.title)));
@@ -182,8 +242,9 @@ test("host controls: skip, pause restarts the song, finish, and options in the l
   const [a, b] = g.players.map((p) => p.id);
   assert.throws(() => act(g, b, "options", at + 3, { rounds: 10 }), /hostOnly/);
   assert.throws(() => act(g, a, "options", at + 3, { playlist: "nope" }), /invalidAction/);
-  g = act(g, a, "options", at + 3, { playlist: PLAYLISTS[0].id, rounds: 20, duration: 20 });
-  assert.deepEqual(g.options, { playlist: PLAYLISTS[0].id, rounds: 20, duration: 20 });
+  assert.throws(() => act(g, a, "options", at + 3, { hints: "yes" }), /invalidAction/);
+  g = act(g, a, "options", at + 3, { playlist: PLAYLISTS[0].id, rounds: 20, duration: 20, hints: false });
+  assert.deepEqual(g.options, { playlist: PLAYLISTS[0].id, rounds: 20, duration: 20, hints: false });
   g = act(g, a, "start", at + 4);
   assert.ok(g.queue.every((t) => PLAYLISTS[0].tracks.some((x) => x.id === t.id)));
   g = act(g, a, "skip", g.startAt! + 2000);

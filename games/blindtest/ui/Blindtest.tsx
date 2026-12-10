@@ -48,7 +48,7 @@ export default function Blindtest() {
     {room.loading ? <main className="bt-loading" role="status">{tx.loading}</main>
       : !g ? <Home tx={tx} busy={room.busy} code={room.room} setCode={room.setRoom} preview={room.preview} recent={room.recent} hasRecent={!!room.recent && room.hasSession(room.recent)} enter={room.enter} />
       : g.phase === "lobby" ? <Lobby game={g} tx={tx} lang={lang} busy={room.busy} act={room.act} copy={() => void copy()} copied={copied} />
-      : <Stage game={g} tx={tx} lang={lang} busy={room.busy} act={room.act} />}
+      : <Stage game={g} tx={tx} lang={lang} busy={room.busy} act={room.act} refresh={room.refresh} />}
     {g?.paused && <div className="bt-pause-veil" role="status"><div className="ui-panel"><h2>{tx.paused}</h2><p>{g.pauseReason === "offline" ? tx.offlinePause : tx.hostPause}</p>{host && <button className="ui-button is-primary" disabled={room.busy} onClick={() => void room.act({ type: "pause" })}>{tx.resumeGame}</button>}</div></div>}
     {rules && <Rules tx={tx} onClose={() => setRules(false)} />}
     {g && confirm && <ConfirmAction key={confirm} lang={lang} title={confirm === "leave" ? tx.leave : confirm === "finish" ? tx.finish : tx.resign}

@@ -8,3 +8,5 @@ export const MIX = "mix";
 export const OFFLINE_MS = 60000;
 /** Points for a part found at once, down to the floor at the very end; the first to find it earns a bonus. */
 export const MAX_POINTS = 100, MIN_POINTS = 40, FIRST_BONUS = 20;
+/** Shares of the listening time after which the letters of the answers start to show, when hints are on. */
+export const HINT_STEPS = [0.3, 0.55, 0.8] as const;
