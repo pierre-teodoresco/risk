@@ -98,8 +98,9 @@ test("a near guess says which part is near; the other part is still to find", ()
   assert.equal(g.players[0].lastGuess?.near, "title");
 });
 
-test("hints show letters as time passes, only when the option is on", () => {
-  let g = start(2);
+test("hints show letters as time passes, only when the host turns them on", () => {
+  assert.equal(room(1).options.hints, false);
+  let g = start(2, { hints: true });
   const [a, b] = g.players.map((p) => p.id);
   g.queue[0] = { id: 1, artist: "Wham!", title: "Wake Me Up Before You Go-Go", cover: "https://x" };
   const t0 = g.startAt!, span = g.options.duration * 1000;

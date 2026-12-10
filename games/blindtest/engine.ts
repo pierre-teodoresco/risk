@@ -70,7 +70,7 @@ function newPlayer(input: Record<string, unknown>, hash: string, now: number): P
 export function createGame(code: string, input: Record<string, unknown>, hash: string, now: number): Game {
   const p = newPlayer(input, hash, now);
   return { game: "blindtest", code, channel: uid(), revision: 0, created: now, updated: now, host: p.id, players: [p],
-    phase: "lobby", step: "listening", options: { playlist: MIX, rounds: 15, duration: 30, hints: true }, queue: [], started: 0,
+    phase: "lobby", step: "listening", options: { playlist: MIX, rounds: 15, duration: 30, hints: false }, queue: [], started: 0,
     round: 0, startAt: null, deadline: null, paused: false, pauseReason: null, pausedRemaining: null, pausedStart: null,
     history: [], events: [] };
 }

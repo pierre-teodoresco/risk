@@ -399,14 +399,15 @@ for (const [game, opening, illegal] of [
   console.log("Created Blind test room " + code);
   assert.ok(create.game.playlists.length >= 9);
   assert.equal((await req("/api/rooms/" + code)).error, "roomNotFound");
-  const options = await req(path, create.token, { type: "options", playlist: "hits-80", rounds: 10, duration: 15 });
+  assert.equal(create.game.options.hints, false);
+  const options = await req(path, create.token, { type: "options", playlist: "hits-80", rounds: 10, duration: 15, hints: true });
   assert.equal(options.status, 200, JSON.stringify(options));
   const start = await req(path, create.token, { type: "start" });
   assert.equal(start.status, 200, JSON.stringify(start));
   let g = start.game;
   assert.equal(g.step, "listening"); assert.equal(g.rounds, 10); assert.ok(typeof g.audio === "string");
   assert.ok(!("queue" in g) && !JSON.stringify(g).includes("tokenHash"));
-  // Hints are on by default: no letters yet, the first ones come at 30 % of the 15 seconds.
+  // Hints turned on: no letters yet, the first ones come at 30 % of the 15 seconds.
   assert.equal(g.options.hints, true);
   assert.equal(g.clues.artist, null); assert.equal(g.clues.title, null); assert.equal(g.clues.next, g.startAt + 4500);
   // Latecomers join a game in progress.
